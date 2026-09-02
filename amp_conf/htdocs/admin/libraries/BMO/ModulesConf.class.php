@@ -27,6 +27,7 @@ class ModulesConf {
 			$this->conf->addEntry("modules", "noload=chan_oss.so");
 			$this->conf->addEntry("modules", "noload=app_directory_odbcstorage.so");
 			$this->conf->addEntry("modules", "noload=app_voicemail_odbcstorage.so");
+			$this->conf->addEntry("modules", "noload=chan_ooh323.so");
 		}
 		// https://issues.asterisk.org/jira/browse/ASTERISK-25966
 		//  and
