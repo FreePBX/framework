@@ -260,6 +260,11 @@ $installer->install_upgrades(getversion());
 //
 $installer->freepbx_settings_init(true);
 
+// close default WAN-reachable H.323 on existing systems
+if (method_exists(\FreePBX::Framework(), 'hardenDefaultOoh323')) {
+	\FreePBX::Framework()->hardenDefaultOoh323();
+}
+
 // We now delete the files, this makes sure that if someone had an unprotected system where they have not enabled
 // the .htaccess files or otherwise allowed direct access, that these files are not around to possibly cause problems
 //
