@@ -18,6 +18,47 @@ class Framework extends FreePBX_Helpers implements BMO {
 	}
 	/** BMO Required Interfaces */
 	public function install() {
+		$this->hardenDefaultOoh323();
+	}
+
+	/**
+	 * FREEI-3153: default chan_ooh323 listens on 0.0.0.0:1720.
+	 * Disable it and bind localhost when ooh323.conf is still the packaged sample.
+	 * Customized H.323 configs are left alone.
+	 */
+	public function hardenDefaultOoh323() {
+		$etc = $this->freepbx->Config->get('ASTETCDIR') ?: '/etc/asterisk';
+		$ooh = rtrim($etc, '/') . '/ooh323.conf';
+		$defaultHashes = array(
+			'759af29fad58da2d1ab6030551defa674426f34c29641e749eede75cd3ff7ea1',
+		);
+
+		$isDefault = !file_exists($ooh);
+		if (!$isDefault) {
+			$isDefault = in_array(hash_file('sha256', $ooh), $defaultHashes, true);
+		}
+		if (!$isDefault) {
+			return false;
+		}
+
+		if (file_exists($ooh)) {
+			$contents = file_get_contents($ooh);
+			$updated = preg_replace('/^bindaddr\s*=\s*0\.0\.0\.0\s*$/m', 'bindaddr=127.0.0.1', $contents, 1);
+			if ($updated !== null && $updated !== $contents) {
+				$stat = stat($ooh);
+				file_put_contents($ooh, $updated);
+				if ($stat && function_exists('posix_geteuid') && posix_geteuid() === 0) {
+					@chown($ooh, $stat['uid']);
+					@chgrp($ooh, $stat['gid']);
+				}
+			}
+		}
+
+		$this->freepbx->ModulesConf()->noload('chan_ooh323.so');
+		if (function_exists('out')) {
+			out(_("Restricted default H.323 (chan_ooh323) to localhost / noload"));
+		}
+		return true;
 	}
 	public function uninstall() {
 	}
