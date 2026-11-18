@@ -107,6 +107,10 @@ if (!isset($_SESSION['AMP_user'])) {
 	}
 
 	if (isset($_SESSION['AMP_user'])) {
+		// Drop the pre-login id so a caller-supplied id cannot become the authenticated session.
+		if (session_status() === PHP_SESSION_ACTIVE && !headers_sent()) {
+			session_regenerate_id(true);
+		}
 		define('FREEPBX_IS_AUTH', 'TRUE');
 		FreePBX::Modules()->getActiveModules(false);
 	}
