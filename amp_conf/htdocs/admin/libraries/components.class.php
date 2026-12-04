@@ -80,6 +80,14 @@ class component {
 		}
 	}
 
+	/**
+	 * Shared by guielement so section collapse state is the same array.
+	 * Must return by reference; guielement cannot read protected $opts.
+	 */
+	public function &getOpts() {
+		return $this->opts;
+	}
+
 	/*
 	 * add GUI element.
 	 * $mode = In 'basic mode', we will not display 'advanced' mode requested settings. Default is 'basic' to compatible with current behaviour.
@@ -528,7 +536,11 @@ class guielement {
 		$this->type = '';
 
 
-		$this->_opts = & $CC->_opts;
+		if (isset($CC) && $CC instanceof component) {
+			$this->_opts =& $CC->getOpts();
+		} else {
+			$this->_opts = [];
+		}
 	}
 
 	public function get($key) {
