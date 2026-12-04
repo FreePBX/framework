@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 06:15-0500\n"
+"POT-Creation-Date: 2026-12-04 05:37-0500\n"
 "PO-Revision-Date: 2016-03-08 06:00+0200\n"
 "Last-Translator: Andrew <andrew.nagy@the159.com>\n"
 "Language-Team: Russian <http://weblate.freepbx.org/projects/freepbx/"
@@ -180,14 +180,14 @@ msgid "%s (%s) System Updates"
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:683
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:473
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:481
 #, php-format
 msgid "%s (Cur v. %s) should be upgraded to v. %s to fix security issues: %s"
 msgstr ""
 "%s (Текущая вер. %s) будет обновлен до вер. %s для устранения проблемы "
 "безопасности: %s "
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:444
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:452
 #, php-format
 msgid "%s (current: %s)"
 msgstr "%s (текущий: %s)"
@@ -217,8 +217,8 @@ msgstr "%s Устройства"
 msgid "%s Extensions"
 msgstr "%s Внутренние номера"
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:401
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:408
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:407
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:414
 #, php-format
 msgid "%s Likely will not work as expected"
 msgstr "%s Скорее всего не работает так, как ожидается"
@@ -228,7 +228,7 @@ msgstr "%s Скорее всего не работает так, как ожид
 msgid "%s Message"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:413
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:421
 #, php-format
 msgid "%s New modules are available"
 msgstr "%s Новый модуль доступен"
@@ -271,7 +271,7 @@ msgstr ""
 msgid "%s Upgrade Available (%s)"
 msgstr "%s Обновление доступно (%s)"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3297
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3318
 #, php-format
 msgid "%s [not enabled]"
 msgstr "%s [не задействовано]"
@@ -286,7 +286,7 @@ msgstr "%s администраторы"
 msgid "%s already exists"
 msgstr "%s уже существует"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:679
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:681
 #, php-format
 msgid "%s already exists, and is not a symlink!"
 msgstr ""
@@ -424,12 +424,12 @@ msgstr "%s содержит /"
 msgid "%s disabled successfully"
 msgstr "%s деактивирован успешно"
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1645
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1647
 #, php-format
 msgid "%s does not exist online, unable to upgrade"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1639
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1641
 #, php-format
 msgid "%s does not have a valid JSON update file, unable to upgrade"
 msgstr ""
@@ -444,26 +444,26 @@ msgstr ""
 msgid "%s enabled successfully"
 msgstr "%s активирован успешно"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:751
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:753
 #, php-format
 msgid "%s failed to copy from module directory"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:685
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:687
 #, php-format
 msgid "%s from %s/%s (Already exists, linked to something else)"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:680
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:682
 #, php-format
 msgid "%s from %s/%s (Already exists, not a link)"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:637
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:650
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:662
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:674
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:696
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:639
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:652
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:664
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:676
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:698
 #, php-format
 msgid "%s from %s/%s (Bad Permissions)"
 msgstr ""
@@ -487,7 +487,7 @@ msgstr "%s инсталлирован успешно"
 msgid "%s is a registered trademark of"
 msgstr "%s является торговой маркой "
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:731
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:733
 #, php-format
 msgid "%s is a symbolic link, failed to unlink!"
 msgstr ""
@@ -497,17 +497,17 @@ msgstr ""
 msgid "%s is already in use sip.conf. Can not continue"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1648
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1650
 #, php-format
 msgid "%s is newer than online version, unable to upgrade"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1642
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1644
 #, php-format
 msgid "%s is not a locally installed module, unable to upgrade"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1651
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1653
 #, php-format
 msgid "%s is the same as the online version, unable to upgrade"
 msgstr ""
@@ -534,10 +534,10 @@ msgstr ""
 "использовать %s с текущим браузером, но ваш опыт может уменьшиться если это "
 "не поддерживать как следует."
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:219
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:446
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:484
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:524
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:225
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:452
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:490
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:530
 #, php-format
 msgid "%s skipped by configuration"
 msgstr ""
@@ -553,12 +553,12 @@ msgstr "%s в %s и включить"
 msgid "%s uninstalled successfully"
 msgstr "%s деинсталлирован успешно"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1162
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1174
 #, php-format
 msgid "%s version %s or below is required, you have %s"
 msgstr "%s Требуется версия %s или ниже, установлено %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1175
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1187
 #, php-format
 msgid "%s version %s or higher is required, you have %s"
 msgstr "Требуется %s версии %s или выше, в наличии же %s"
@@ -582,7 +582,7 @@ msgid ""
 "forked inside of Asterisk until this is resolved"
 msgstr ""
 
-#: install.php:37
+#: install.php:62
 #, php-format
 msgid "'cp -rf' from src: '%s' to dst: '%s'...details follow"
 msgstr "'cp -rf' from src: '%s' to dst: '%s'...детали ниже"
@@ -634,11 +634,11 @@ msgstr ""
 msgid ". It is recommended not to use chan_sip settings."
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:231
+#: amp_conf/htdocs/admin/config.php:232
 msgid ".htaccess files are disabled on this webserver. Please enable them"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:244
+#: amp_conf/htdocs/admin/config.php:245
 msgid ".htaccess files are not supported on this webserver."
 msgstr "Файлы .htaccess не поддерживаются на этом вэб-сервере."
 
@@ -646,7 +646,7 @@ msgstr "Файлы .htaccess не поддерживаются на этом в�
 msgid "0 admins"
 msgstr "0 администраторов"
 
-#: amp.i18n.php:118 installlib/installer.class.php:270
+#: amp.i18n.php:118 installlib/installer.class.php:274
 msgid "0 for disabling the Random Sleep And Max sleep you can set is 30"
 msgstr ""
 
@@ -662,7 +662,7 @@ msgstr "10-ти значный шаблон"
 msgid "11 Digit Patterns"
 msgstr "11-ти значный шаблон"
 
-#: amp_conf/htdocs/admin/config.php:673
+#: amp_conf/htdocs/admin/config.php:674
 #, php-format
 msgid "404 Not found (%s)"
 msgstr "404 Не найдено (%s)"
@@ -714,12 +714,12 @@ msgstr ""
 "зарегистрироваться. Не изменяйте эту опцию, кроме случая, когда вы "
 "контролируете оба сервера и уверены, что это действительно необходимо!"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1159
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1171
 #, php-format
 msgid "A %s version below %s is required, you have %s"
 msgstr "Требуется версия %s не ниже %s, в наличии же %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1165
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1177
 #, php-format
 msgid "A %s version newer than %s required, you have %s"
 msgstr "Версия %s новее, чем %s требуемая, в наличии же %s"
@@ -839,9 +839,9 @@ msgstr ""
 msgid "ALL SECTIONS"
 msgstr "ВСЕ СЕКЦИИ"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:220
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:233
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:257
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:261
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:274
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:298
 #, php-format
 msgid "AMI failure details:"
 msgstr "Ошибка AMI детальней:"
@@ -875,7 +875,7 @@ msgid ""
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1027
-#: amp_conf/htdocs/admin/libraries/Console/Util.class.php:168 install.php:133
+#: amp_conf/htdocs/admin/libraries/Console/Util.class.php:168 install.php:158
 msgid "APT trusted key directory does not exist. This system may not use APT."
 msgstr ""
 
@@ -1325,6 +1325,10 @@ msgstr "Разрешённые кодеки"
 msgid "Already Migrated!"
 msgstr "Уже перенесено!"
 
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2034
+msgid "Already at the latest online licensed and updated version"
+msgstr ""
+
 #: amp.i18n.php:606
 msgid "Alt for Footer Logo"
 msgstr "Всплывающий комментарий для логотипа в нижнем колонтитуле"
@@ -1394,7 +1398,7 @@ msgid ""
 "following notation: ^{MY_VAR}"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3169
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3190
 msgid ""
 "An unauthorized system user account called 'ssh' was discovered in /etc/"
 "passwd. Please remove any alias lines referencing 'useradd' in /root/.bashrc "
@@ -1464,7 +1468,7 @@ msgstr ""
 msgid "Are you sure you want to set %s to its default?"
 msgstr "Действительно хотите установить %s в значение по умолчанию?"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:503
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:505
 msgid ""
 "As the app_meetme Asterisk application is deprecated and scheduled for "
 "removal in Asterisk 21, it's recommended that it be changed to "
@@ -1563,7 +1567,7 @@ msgstr "Директория модулей Астериск"
 msgid "Asterisk Outbound Trunk Dial Options"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:498
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:500
 msgid "Asterisk Reload Skipped"
 msgstr ""
 
@@ -1640,7 +1644,7 @@ msgstr ""
 msgid "Asterisk may not be running."
 msgstr "Астериск не может быть запущен."
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:498
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:500
 #, php-format
 msgid ""
 "Asterisk reload was skipped but the %s configuration files were still "
@@ -1667,7 +1671,7 @@ msgstr "Попытка загрузить %s,но это не определил
 msgid "Attempted to load %s with a hint of %s and it didn't exist"
 msgstr "Попытка загрузить %s  с подсказкой %s  но  оно не существует"
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1770
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1797
 #, php-format
 msgid "Attempting to Enable %s"
 msgstr "Попытка включить %s"
@@ -1910,6 +1914,7 @@ msgid "Both"
 msgstr "Оба"
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1223
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2016
 #: amp_conf/htdocs/admin/page.modules.php:888
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:99
 msgid "Broken"
@@ -1931,7 +1936,7 @@ msgstr ""
 msgid "Browser Stats"
 msgstr ""
 
-#: install.php:551
+#: install.php:595
 msgid "Building Packaged Scripts..."
 msgstr ""
 
@@ -2254,13 +2259,13 @@ msgstr ""
 "Невозможно прочитать содержимое папки  %s. Пожалуйста  запустите(из консоли "
 "CLI):%s"
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1495
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1523
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1557
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1601
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1665
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1739
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1792
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1497
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1525
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1559
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1603
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1667
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1766
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1819
 msgid "Can not run this command while 'Developer Mode' is enabled"
 msgstr ""
 
@@ -2323,31 +2328,31 @@ msgstr ""
 msgid "Cannot connect to Asterisk Manager with "
 msgstr "Невозможно соединиться к Asterisk Manager с "
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2350
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2368
 #, php-format
 msgid "Cannot delete directory %s"
 msgstr "Невозможно удалить директорию %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2159
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2248
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2176
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2265
 msgid "Cannot disable: The following modules depend on this one: "
 msgstr "Не отключить: Выбранный модуль зависит от: "
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1983
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1995
 msgid "Cannot find module"
 msgstr "Модуль не найден"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:633
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:635
 #, php-format
 msgid "Cannot remove conflicting file %s (Bad Permissions)"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:632
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:634
 #, php-format
 msgid "Cannot remove conflicting file %s. Check Permissions?"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:626
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:628
 #, php-format
 msgid "Cannot replace reserved file %s from module %s (Not allowed)"
 msgstr ""
@@ -2356,11 +2361,11 @@ msgstr ""
 msgid "Cannot revoke null key!"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:636
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:649
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:661
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:673
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:695
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:638
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:651
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:663
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:675
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:697
 #, php-format
 msgid "Cannot symlink %s to %s. Check Permissions?"
 msgstr ""
@@ -2369,7 +2374,7 @@ msgstr ""
 msgid "Cannot trust null key!"
 msgstr ""
 
-#: install.php:495
+#: install.php:539
 msgid "Cant Find Framework XML"
 msgstr "Невозможно найти XML-фреймворк"
 
@@ -2377,7 +2382,7 @@ msgstr "Невозможно найти XML-фреймворк"
 msgid "Cant Reach Online Server"
 msgstr "Невозможно достичь онлайн сервер"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1569
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1581
 #, php-format
 msgid ""
 "Cant Verify downloaded module %s. Unable to trust GPG Key - aborting (Cause: "
@@ -2386,7 +2391,7 @@ msgstr ""
 "Невозможно проверить  загруженный модуль %s. Нет доверия GPG ключу - "
 "завершение (Причина: %s)"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1566
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1578
 #, php-format
 msgid ""
 "Cant Verify downloaded module %s. Unable to trust GPG Key - aborting (Cause: "
@@ -2515,7 +2520,7 @@ msgstr "Проверка онлайн, пожалуйста ожидайте..."
 msgid "Checking Signatures of Modules..."
 msgstr "Проверка сигнатур модулей..."
 
-#: amp_conf/htdocs/admin/libraries/Console/Util.class.php:164 install.php:565
+#: amp_conf/htdocs/admin/libraries/Console/Util.class.php:164 install.php:609
 msgid "Checking and updating Sangoma Debian Repository GPG Key..."
 msgstr ""
 
@@ -2724,11 +2729,11 @@ msgstr ""
 msgid "Common utilities"
 msgstr "Общие утилиты"
 
-#: install.php:489
+#: install.php:533
 msgid "Compressing Framework CSS..."
 msgstr ""
 
-#: install.php:480
+#: install.php:524
 msgid "Compressing Web Files"
 msgstr ""
 
@@ -2736,7 +2741,7 @@ msgstr ""
 msgid "Conference Room App"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:503
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:505
 msgid "Conference app_meetme"
 msgstr ""
 
@@ -2920,9 +2925,9 @@ msgstr ""
 msgid "Core device has been updated successfully"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1335
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1679
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1761
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1347
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1691
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1773
 #, php-format
 msgid "Could Not Create Cache Folder: %s"
 msgstr "Невозможно создать директорию для кэша: %s"
@@ -2937,23 +2942,23 @@ msgstr "Невозможно создать ключевую для Астери
 msgid "Could not delete %s"
 msgstr "Невозможно удалить %s"
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1569
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1571
 msgid "Could not determine module name"
 msgstr "Неопределимое имя модуля"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:839
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:851
 msgid ""
 "Could not find dependency locally and 'Developer Mode' is enabled so will "
 "not check online"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1587
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1847
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1599
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1859
 #, php-format
 msgid "Could not find extracted module: %s"
 msgstr "Невозможно найти распакованный модуль:  %s"
 
-#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:99 install.php:54
+#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:99 install.php:79
 msgid "Could not find gpg command!"
 msgstr ""
 
@@ -2966,36 +2971,36 @@ msgstr "Невозможно обнаружить подписанный мод�
 msgid "Could not load a class for %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1468
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1645
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1480
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1657
 #, php-format
 msgid "Could not move %s to %s"
 msgstr "Невозможно переместить %s в %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1990
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2002
 msgid "Could not read module.xml"
 msgstr "Не чиается module.xml"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1447
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1621
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1459
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1633
 #, php-format
 msgid "Could not remove %s to install new version"
 msgstr "Невозможно удалить %s для инсталляции новой версии"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1464
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1641
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1917
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1476
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1653
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1929
 #, php-format
 msgid "Could not remove old module %s to install new version"
 msgstr "Невозможно удалить старый модуль %s для инсталляции новой версии"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1948
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1960
 #, php-format
 msgid "Could not remove temporary location %s"
 msgstr "Невозможно удалить временное расположение %s"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:887
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:902
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:889
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:904
 #, php-format
 msgid "Could not run %s script."
 msgstr "Не удалось запустить скрипт %s."
@@ -3004,8 +3009,8 @@ msgstr "Не удалось запустить скрипт %s."
 msgid "Could not understand DSN for connect"
 msgstr "Нет возможности распознать DSN для соединения"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1455
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1626
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1467
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1638
 #, php-format
 msgid "Could not untar %s to %s"
 msgstr "Невозможно распаковать %s в %s"
@@ -3057,7 +3062,7 @@ msgstr "Создать подписанный запрос для %s"
 msgid "Critical"
 msgstr "Критично"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3304
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3325
 #, php-format
 msgid "Critical Module \"%s\" is unsigned, re-download immediately"
 msgstr ""
@@ -3142,6 +3147,13 @@ msgstr "Текущий модуль предоставлен по лицензи
 #, php-format
 msgid "Current setting for %s left in place"
 msgstr "Текущая настройка для %s предосставлена"
+
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2032
+#, php-format
+msgid ""
+"Currently at latest online licensed version but renewal update available for "
+"purchase at portal.sangoma.com (%s)"
+msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/BMO/View.class.php:518
 #: ../core/functions.inc/drivers/Custom.class.php:10
@@ -3411,7 +3423,7 @@ msgstr "Файл отладки"
 msgid "Default"
 msgstr "По умолчанию"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:241
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:282
 #: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:371
 msgid "Default Asterisk Manager Password Used"
 msgstr "Используется дефолтный пароль для AMI"
@@ -3660,12 +3672,12 @@ msgstr ""
 msgid "Deny"
 msgstr "Отказано"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:900
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:912
 #, php-format
 msgid "Dependency %s has an unknown state of : %s %s"
 msgstr "Зависимость %s  имеет неизвестный статус: %s %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:897
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:909
 #, php-format
 msgid "Dependency module %s  version %s is Enabled "
 msgstr ""
@@ -3728,7 +3740,7 @@ msgstr "Разрыв"
 msgid "Destroying session"
 msgstr "Разрыв сессии"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:812
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:824
 #, php-format
 msgid "Detected Missing Dependency of: %s %s"
 msgstr "Обнаружена неверная зависимость:%s%s"
@@ -4037,6 +4049,7 @@ msgid "Disable given trunk"
 msgstr "Отключить данный транк"
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1215
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2008
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:107
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:145
 #: amp_conf/htdocs/admin/views/module_admin/tab-scheduler.php:5
@@ -4061,6 +4074,7 @@ msgid "Disabled; Pending %s to %s"
 msgstr "Отключено;Ожидание %s для %s"
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1219
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2012
 msgid "Disabled; Pending upgrade to "
 msgstr "Отключено;Ожидание обновление до"
 
@@ -4216,7 +4230,7 @@ msgstr "Нет прав/невозможно записать в: %s"
 msgid "Don't know about modules yet. It needs to be handed to me"
 msgstr "Пока не знаю о модуле.Мне это  необходимо для поддержки"
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:224
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:230
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:188
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:332
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:345
@@ -4227,13 +4241,13 @@ msgstr "Пока не знаю о модуле.Мне это  необходим
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1344
 #: amp_conf/htdocs/admin/libraries/Console/Util.class.php:34
 #: amp_conf/htdocs/admin/libraries/moduleAdminFunctions.php:40
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2063
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2136
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2286
-#: amp_conf/htdocs/admin/page.modules.php:399 install.php:485 install.php:491
-#: install.php:512 install.php:547 install.php:553 install.php:560
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2075
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2153
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2304
+#: amp_conf/htdocs/admin/page.modules.php:399 install.php:529 install.php:535
+#: install.php:556 install.php:591 install.php:597 install.php:604
 #: installlib/installcommand.class.php:557
-#: installlib/installcommand.class.php:595 ../core/install.php:271
+#: installlib/installcommand.class.php:596 ../core/install.php:271
 #: ../core/install.php:992
 msgid "Done"
 msgstr "Завершено"
@@ -4243,7 +4257,7 @@ msgstr "Завершено"
 msgid "Done with %s"
 msgstr ""
 
-#: install.php:567
+#: install.php:611
 msgid "Done."
 msgstr "Готово."
 
@@ -4356,9 +4370,9 @@ msgstr "Скачивается %s"
 msgid "Downloading & Installing '%s'"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:817
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:876
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:905
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:829
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:888
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:917
 #, php-format
 msgid "Downloading Missing Dependency of: %s %s"
 msgstr "Загрузка ошибочных зависимостей:%s %s"
@@ -4378,7 +4392,7 @@ msgstr ""
 msgid "Downloading module '%s' failed after %s seconds!"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2284
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2302
 #, php-format
 msgid "Dropping table %s..."
 msgstr ""
@@ -4575,7 +4589,7 @@ msgstr "Не допускается пустое значение для это�
 msgid "Enable"
 msgstr "Включить"
 
-#: amp.i18n.php:122 installlib/installer.class.php:252
+#: amp.i18n.php:122 installlib/installer.class.php:256
 msgid ""
 "Enable / disable framework cron jobs logs. If enabled logs will save to "
 "ASTLOGDIR/fwjobs.log file"
@@ -4659,7 +4673,7 @@ msgstr ""
 msgid "Enable fwconsloe cron jobs execution logs"
 msgstr ""
 
-#: installlib/installer.class.php:253
+#: installlib/installer.class.php:257
 msgid "Enable fwconsole cron jobs execution logs"
 msgstr ""
 
@@ -4705,6 +4719,7 @@ msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Job.class.php:79
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1241
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2040
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:147
 #: amp_conf/htdocs/admin/views/module_admin/tab-scheduler.php:4
 #: amp_conf/htdocs/admin/views/oobe.php:4 ../core/views/trunks/trunkgrid.php:44
@@ -4726,6 +4741,7 @@ msgid "Enabled:"
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1239
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2038
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:143
 msgid "Enabled; Not available online"
 msgstr "Задействован; Не доступен он-лайн"
@@ -4761,7 +4777,7 @@ msgid ""
 "sending OPTIONS requests and examining the responses."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:857
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:869
 #, php-format
 msgid "Enabling Missing Dependency of: %s %s"
 msgstr "Включить ошибочные зависимости:%s %s"
@@ -4821,7 +4837,7 @@ msgstr ""
 msgid "Enforce that RTP must be symmetric. This should almost always be on."
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:797
+#: amp_conf/htdocs/admin/config.php:798
 msgid "English"
 msgstr "Английский"
 
@@ -4880,17 +4896,17 @@ msgstr "Ошибка генерации запроса подписи:%s"
 msgid "Error Signing Cert with '%s': %s"
 msgstr "Ошибка при подписывании сертификата  '%s': %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1923
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1935
 #, php-format
 msgid "Error creating module directory: %s"
 msgstr "Ошибка создания директории модуля:%s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1832
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1844
 #, php-format
 msgid "Error creating temporary directory: %s"
 msgstr "Ошибка при создании временной директории: %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2357
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2375
 #, php-format
 msgid "Error deleting directory %s (code %d)"
 msgstr "Ошибка при удалении директории %s (код %d)"
@@ -4899,16 +4915,16 @@ msgstr "Ошибка при удалении директории %s (код %d)
 msgid "Error fetching prefix list for: "
 msgstr "Ошибка вызова списка префиксов для: "
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1797
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1809
 msgid ""
 "Error finding uploaded file - check your PHP and/or web server configuration"
 msgstr ""
 "Обнаружена ошибка в скаченом файле - проверьте ваш РНР и/или конфигурацию "
 "вэб сервера"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1858
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1868
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1874
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1870
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1880
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1886
 #, php-format
 msgid "Error from %s: %s"
 msgstr "Ошибка от %s: %s"
@@ -4934,8 +4950,8 @@ msgid "Error opening %s for reading"
 msgstr "Ошибка в открытии %s для чтения"
 
 #: amp_conf/htdocs/admin/libraries/Console/Validate.class.php:99
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1490
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1710
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1502
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1722
 #, php-format
 msgid "Error opening %s for writing"
 msgstr "Ошибка в открытии %s для записи"
@@ -4949,7 +4965,7 @@ msgstr ""
 msgid "Error uninstalling core reason(s): %s"
 msgstr ""
 
-#: install.php:562
+#: install.php:606
 #, php-format
 msgid "Error updating GPG Keys: %s"
 msgstr ""
@@ -4959,12 +4975,12 @@ msgstr ""
 msgid "Error updating GPG key: %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2084
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2089
 #, php-format
 msgid "Error updating database. Command was: %s; error was: %s "
 msgstr "Ошибка при обновлении базы данных. Вызов команды: %s; ошибка: %s "
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2271
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2289
 msgid "Error updating database: "
 msgstr "Ошибка при обновлении базы данных: "
 
@@ -5073,8 +5089,8 @@ msgstr ""
 msgid "Executes fwconsole commands"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:886
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:901
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:888
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:903
 #, php-format
 msgid "Exit code was %s and output was: %s"
 msgstr "Код ошибки %s и вывод %s"
@@ -5277,19 +5293,19 @@ msgstr "АЬАЬ"
 msgid "FOP Web Root Dir"
 msgstr "Корневая директория вэб для FOP"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:231
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:272
 #, php-format
 msgid "Failed changing AMI password to [%s], internal failure details follow:"
 msgstr ""
 "Не удалось изменить пароль AMI для [%s], детали внутренней ошибки ниже:"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:218
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:259
 #, php-format
 msgid "Failed changing AMI user to [%s], internal failure details follow:"
 msgstr ""
 "Не удалось изменить пользователя AMI для [%s], детали внутренней ошибки ниже:"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:255
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:296
 #, php-format
 msgid ""
 "Failed changing AMI writetimout to [%s], internal failure details follow:"
@@ -5297,8 +5313,8 @@ msgstr ""
 "Не удалось изменить таймаут записи AMI для [%s], детали внутренней ошибки "
 "ниже:"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1518
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1706
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1530
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1718
 #, php-format
 msgid "Failed download module tarball from %s, server may be down"
 msgstr "Не удалось скачать пакет модуля с %s, возможно сервер остановлен"
@@ -5311,7 +5327,7 @@ msgstr "Не удалось удалить"
 msgid "Failed to Remove directory"
 msgstr "Ошибка перемещения директории"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:760
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:762
 msgid "Failed to copy from module agi-bin"
 msgstr ""
 
@@ -5327,16 +5343,16 @@ msgstr ""
 msgid "Failed to create extension"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1058 install.php:164
+#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1058 install.php:189
 #, php-format
 msgid "Failed to dearmor GPG key. Exit code: %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1035 install.php:141
+#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1035 install.php:166
 msgid "Failed to download GPG key."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3236
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3257
 #, php-format
 msgid "Failed to get remote file, error was: %s"
 msgstr ""
@@ -5348,7 +5364,7 @@ msgstr ""
 "Ошибка получения удалённого файла, зеркало вебсервера возможно не "
 "работоспособно:%s"
 
-#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1063 install.php:169
+#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1063 install.php:194
 msgid "Failed to install GPG key."
 msgstr ""
 
@@ -5374,7 +5390,7 @@ msgstr ""
 msgid "Failed to read manager file to add writetimeout"
 msgstr "Ошибка чтения файла менеджера для добавления таймаута записи"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:272
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:313
 msgid ""
 "Failed to reload AMI, manual reload will be necessary, try: [asterisk -rx "
 "'module reload manager']"
@@ -5382,16 +5398,16 @@ msgstr ""
 "Ошибка перезагрузки AMI,необходима ручная перезагрузка,попробуйте:[asterisk -"
 "rx 'module reload manager']"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1289
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1301
 msgid "Failed to run enable method"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2042
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2068
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2054
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2080
 msgid "Failed to run installation scripts"
 msgstr "Ошибка при исполнении скрипта инсталляции"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2275
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2293
 msgid "Failed to run un-installation scripts"
 msgstr "Ошибка при выполнении скрипта удаления"
 
@@ -5432,11 +5448,11 @@ msgstr ""
 msgid "Failed to updated core device"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1052 install.php:158
+#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1052 install.php:183
 msgid "Failed to write downloaded GPG key."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1784
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1796
 msgid "Failed to write file to disk"
 msgstr "Ошибка записи файла на диск"
 
@@ -5491,7 +5507,7 @@ msgstr ""
 msgid "Fetchs particular core device"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:654
+#: amp_conf/htdocs/admin/config.php:655
 #, php-format
 msgid "File %s has a revoked signature. Can not load"
 msgstr "Файл %s имеет отозванную подпись. Не может быть загружен"
@@ -5501,33 +5517,33 @@ msgstr "Файл %s имеет отозванную подпись. Не мож�
 msgid "File '%s' does not exist"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1582
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1842
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1594
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1854
 #, php-format
 msgid "File Integrity failed for %s - aborting (Cause: %s)"
 msgstr "Ошибка целостности файла %s - завершение(Причина: %s)"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1574
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1577
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1839
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1586
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1589
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1851
 #, php-format
 msgid "File Integrity failed for %s - aborting (GPG Verify File check failed)"
 msgstr ""
 "Ошибка целостности файла %s - завершение(Ошибка при проверке GPG-верфикации)"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1598
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1610
 #, php-format
 msgid "File Integrity failed for %s - aborting (md5sum did not match)"
 msgstr ""
 "Ошибка целостности файла %s - завершение(md5-контрольные суммы не совпадают)"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1562
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1606
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1574
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1618
 #, php-format
 msgid "File Integrity failed for %s - aborting (sha1 did not match)"
 msgstr "Ошибка целостности файла %s - завершение(sha1 не совпадают)"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1787
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1799
 msgid "File upload stopped by extension"
 msgstr "Загрузка файла приостановлено  внутренним номером"
 
@@ -5606,7 +5622,7 @@ msgstr ""
 "голосовой почты BUSY). Если же установить этот флаг в НЕТ, то неотвеченные "
 "вызовы по второй линии будут отмечаться как <b>no-answer</b>."
 
-#: amp_conf/htdocs/admin/config.php:831
+#: amp_conf/htdocs/admin/config.php:832
 msgid "For further help, please contact"
 msgstr ""
 
@@ -5785,7 +5801,7 @@ msgstr ""
 msgid "Forward"
 msgstr "Переслать"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:837
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:849
 #, php-format
 msgid "Found local Dependency of: %s %s"
 msgstr ""
@@ -5801,7 +5817,7 @@ msgstr ""
 msgid "Found what appear to be invalid emergency callerid entries."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2091
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2107
 #, php-format
 msgid "Framework Detected, Setting FreePBX Version to %s"
 msgstr "Обнаружена платформа, установка версии FreePBX в %s"
@@ -5814,7 +5830,7 @@ msgstr "Администрирование FreePBX"
 msgid "FreePBX Framework"
 msgstr "Основа FreePBX"
 
-#: amp.i18n.php:114 installlib/installer.class.php:269
+#: amp.i18n.php:114 installlib/installer.class.php:273
 msgid "FreePBX JOBs Maximum Random sleep"
 msgstr ""
 
@@ -5987,7 +6003,7 @@ msgid "GPG key is up to date."
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1070
-#: amp_conf/htdocs/admin/libraries/Console/Util.class.php:176 install.php:176
+#: amp_conf/htdocs/admin/libraries/Console/Util.class.php:176 install.php:201
 msgid "GPG key updated successfully."
 msgstr ""
 
@@ -6049,7 +6065,7 @@ msgstr ""
 "событиях. Если используется опция Early Dial например на некоторых телефонах "
 "Grandstream, возможно нужно установить эту опцию в false."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2128
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2145
 msgid "Generating CSS..."
 msgstr "Генерируется CSS..."
 
@@ -6141,7 +6157,7 @@ msgid ""
 "authenticate to the system"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:835
+#: amp_conf/htdocs/admin/config.php:836
 msgid "Go Back"
 msgstr ""
 
@@ -6867,12 +6883,12 @@ msgstr "Входящий"
 msgid "Incoming DID"
 msgstr "Входящий DID"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1894
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1906
 #, php-format
 msgid "Incorrect Number of Directories for %s"
 msgstr "Неверный номер Директории для %s"
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:409
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:415
 #, php-format
 msgid "Incorrect permissions please check the permission your trying to set"
 msgstr ""
@@ -6929,11 +6945,11 @@ msgstr "Установить"
 msgid "Install all local modules, accepts no arguments"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:833
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:853
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:872
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:892
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:921
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:845
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:865
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:884
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:904
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:933
 #, php-format
 msgid "Installed Missing Dependency of: %s %s"
 msgstr "Установлены ошибочные зависимости:%s %s"
@@ -6956,11 +6972,11 @@ msgstr ""
 msgid "Installing %s"
 msgstr "Установка %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:827
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:847
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:866
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:886
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:915
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:839
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:859
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:878
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:898
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:927
 #, php-format
 msgid "Installing Missing Dependency of: %s %s"
 msgstr "Установка ошибочных зависимостей:%s %s"
@@ -6972,6 +6988,11 @@ msgstr "Инсталляция  ядра ..."
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1108
 #, php-format
 msgid "Installing missing modules: %s"
+msgstr ""
+
+#: install.php:456
+#, php-format
+msgid "Installing root-owned fwconsole to %s.."
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1425
@@ -7015,14 +7036,14 @@ msgstr ""
 msgid "Internal Auto Answer Default"
 msgstr "Установки по умолчанию для автоответа"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2098
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2115
 msgid ""
 "Internal Error. Function getVersion did not match the Framework version, "
 "even after it was suppose to be applied"
 msgstr ""
 "Внутренняя ошибка.Функция getVersion не соответствовала версии платформы."
 
-#: install.php:509
+#: install.php:553
 msgid ""
 "Internal Error. Function install_getversion did not match the Framework "
 "version, even after it was suppose to be applied"
@@ -7078,7 +7099,7 @@ msgstr ""
 msgid "Invalid Trunk Name entered"
 msgstr "Указано неверное имя транка"
 
-#: amp_conf/htdocs/admin/config.php:501
+#: amp_conf/htdocs/admin/config.php:502
 msgid "Invalid Username or Password"
 msgstr "Неверное имя пользователя или пароль"
 
@@ -7086,7 +7107,7 @@ msgstr "Неверное имя пользователя или пароль"
 msgid "Invalid certificate name"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2409
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2430
 msgid "Invalid description"
 msgstr "Неверное описание"
 
@@ -7252,6 +7273,7 @@ msgid "Left upper logo.Path is relative to admin."
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1268
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2067
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:60
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:220
 msgid "License"
@@ -7314,6 +7336,10 @@ msgstr "Список всех сессий"
 msgid "List all the installed modules"
 msgstr ""
 
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1439
+msgid "List commercial modules online, accepts no arguments"
+msgstr ""
+
 #: amp_conf/htdocs/admin/libraries/Console/Job.class.php:33
 msgid "List known jobs"
 msgstr ""
@@ -7363,7 +7389,7 @@ msgid "Long Distance"
 msgstr "Большое расстояние"
 
 #: amp_conf/htdocs/admin/bootstrap.php:285
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:947
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:949
 msgid "Low Memory Limit"
 msgstr "Ниижний лимит памяти"
 
@@ -7549,7 +7575,7 @@ msgid "Media Use Received Transport"
 msgstr "Медиа поток использует полученный траспортный протокол"
 
 #: amp_conf/htdocs/admin/bootstrap.php:283
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:945
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:947
 msgid "Memory Limit Changed"
 msgstr "Лимит памяти изменён"
 
@@ -7637,7 +7663,7 @@ msgstr ""
 msgid "Minimum time to keep an AoR"
 msgstr "Минимальное время хранения AoR"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:863
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:875
 #, php-format
 msgid "Missing Dependency %s %s successfully enabled"
 msgstr "Отсутствующая  зависимость %s %s успешно включена"
@@ -7654,28 +7680,28 @@ msgstr "Ошибочный O или CN. Невозможно создать"
 msgid "Missing Requirements"
 msgstr "Ошибочные требования"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1781
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1793
 msgid "Missing a temporary folder"
 msgstr "Неверная временная папка"
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1467
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1514
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1604
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1703
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1469
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1516
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1606
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1730
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1742
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1751
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1760
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1784
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1757
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1769
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1778
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1787
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1811
 msgid "Missing module name"
 msgstr "Неверное имя модуля"
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1526
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1560
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1528
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1562
 msgid "Missing module name or URL"
 msgstr "Неверное имя модуля или URL"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1902
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1914
 #, php-format
 msgid "Missing module.xml in %s"
 msgstr "Неверный  module.xml в %s"
@@ -7684,8 +7710,8 @@ msgstr "Неверный  module.xml в %s"
 msgid "Missing outbound routes have been found"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1711
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1719
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1738
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1746
 msgid "Missing repo name"
 msgstr "Неверное имя репозитория"
 
@@ -7720,6 +7746,7 @@ msgstr ""
 #: amp_conf/htdocs/admin/libraries/Console/Localization.class.php:104
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1268
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1361
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2067
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:57
 #: ../core/page.astmodules.php:90 ../core/page.astmodules.php:107
 #: ../core/page.astmodules.php:124
@@ -7728,24 +7755,24 @@ msgstr "Модуль"
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:721
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:732
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1246
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1251
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1257
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2001
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1258
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1263
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1269
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2013
 msgid "Module "
 msgstr "Модуль "
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3284
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3305
 #, php-format
 msgid "Module \"%s\" is is missing its signature status."
 msgstr "Неверный статус сигнатуры модуля %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3306
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3327
 #, php-format
 msgid "Module \"%s\" is unsigned and should be re-downloaded"
 msgstr "Модуль \"%s\" не подписан и должен быть снова загружен"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3299
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3320
 #, php-format
 msgid "Module \"%s\" signed by an invalid key."
 msgstr "Модуль \"%s\" подписан недействительным ключом"
@@ -7756,7 +7783,7 @@ msgstr "Модуль \"%s\" подписан недействительным к
 msgid "Module %s installation completed in %s seconds"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1900
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1927
 #, php-format
 msgid "Module %s installation failed with errors: %s"
 msgstr ""
@@ -7766,7 +7793,7 @@ msgstr ""
 msgid "Module %s installation failed, could not resolve dependencies"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1995
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2007
 #, php-format
 msgid ""
 "Module %s is broken and cannot be installed. You should try to download it "
@@ -7871,7 +7898,7 @@ msgstr "Информация модуля"
 msgid "Module Name"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1909
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1921
 #, php-format
 msgid "Module Name is blank in %s"
 msgstr "Имя модуля пустое в %s"
@@ -7894,8 +7921,8 @@ msgstr ""
 msgid "Module Updates"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1320
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1330
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1332
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1342
 msgid "Module XML was not in the proper format"
 msgstr "Модуль XML был  в неверном формате"
 
@@ -7944,11 +7971,11 @@ msgstr ""
 msgid "Module names"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2155
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2172
 msgid "Module not enabled: cannot disable"
 msgstr "Модуль не задействован: нельзя отменить"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2244
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2261
 msgid "Module not installed: cannot uninstall"
 msgstr "Модуль не установлен: нельзя удалить"
 
@@ -7981,29 +8008,29 @@ msgstr ""
 "Модуль загружен успешно, Необходимо задействовать его используя %s чтобы "
 "сделать его доступным."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3320
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3341
 #, php-format
 msgid ""
 "Module: \"%s\"'s signature has been revoked. Module has been automatically "
 "disabled"
 msgstr "Модуль: \"%s\" сигнатура была отозвана. Модуль автоматически отключен"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3314
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3335
 #, php-format
 msgid "Module: \"%s\", File: \"%s\""
 msgstr "Модуль: \"%s\", Файл: \"%s\""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2078
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2100
 #, php-format
 msgid "Module: %s Updated to version %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2074
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2091
 #, php-format
 msgid "Module: %s installed at version %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3312
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3333
 #, php-format
 msgid ""
 "Module: '%s', File: '%s' (If you just updated FreePBX, you'll need to run "
@@ -8181,6 +8208,11 @@ msgstr ""
 msgid "New Version"
 msgstr ""
 
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2030
+#, php-format
+msgid "Newer than online licensed version (%s)"
+msgstr ""
+
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1233
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:131
 #, php-format
@@ -8291,8 +8323,8 @@ msgstr ""
 msgid "No SIP trunks found."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:925
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:928
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:927
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:930
 msgid "No Swap"
 msgstr ""
 
@@ -8308,7 +8340,7 @@ msgstr ""
 msgid "No description is available."
 msgstr "Описание не доступно."
 
-#: install.php:382
+#: install.php:407
 #, php-format
 msgid "No directory %s, install script not needed"
 msgstr "Нет директории %s, нет необходимости в установке скрипта"
@@ -8322,7 +8354,7 @@ msgstr "Нет включённых модулей, зависящих от эт
 msgid "No file given to load"
 msgstr "Не указан файл для загрузки"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1778
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1790
 msgid "No file was uploaded"
 msgstr "Файл не загружен"
 
@@ -8470,6 +8502,7 @@ msgid "Not Connected"
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1210
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2003
 msgid "Not Installed (Available online: "
 msgstr "Не установлено(Доступно онлайн:"
 
@@ -8479,6 +8512,7 @@ msgid "Not Installed (Available online: %s)"
 msgstr "Не инсталлирован (Доступен он-лайн %s)"
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1208
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2001
 msgid "Not Installed (Locally available)"
 msgstr "Не инсталлирован (доступен локально)"
 
@@ -8667,7 +8701,7 @@ msgstr ""
 msgid "Online upgrade available (%s)"
 msgstr "Доступно он-лайн обновление %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1171
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1183
 #, php-format
 msgid "Only %s version %s is compatible, you have %s"
 msgstr "Только %s версии %s совместима, в наличии же %s"
@@ -9061,12 +9095,12 @@ msgstr ""
 msgid "PEER Details"
 msgstr "опции для PEER"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1032
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1044
 #, php-format
 msgid "PHP Component %s is required but missing from your PHP installation."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1034
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1046
 #, php-format
 msgid ""
 "PHP Component %s version %s is required but missing from you PHP "
@@ -9079,7 +9113,7 @@ msgstr ""
 msgid "PHP Console"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:648
+#: amp_conf/htdocs/admin/config.php:649
 msgid "PHP Console Enabled but not installed"
 msgstr "PHP-консоль включена, но не установлена"
 
@@ -9268,7 +9302,7 @@ msgstr ""
 "Ошибка прав доступа к файлу %s - пожалуйста запустите от пользователя root "
 "для автоматического восстановления"
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:402
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:408
 #, php-format
 msgid "Permissions should be set as integer not a string"
 msgstr ""
@@ -9399,7 +9433,7 @@ msgstr "Пожалуйста, введите пароль пользовател
 msgid "Please execute"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:829
+#: amp_conf/htdocs/admin/config.php:830
 msgid ""
 "Please host the file and use the \"Download (From Web) option\", or ssh to "
 "your FreePBX system and use \n"
@@ -9435,7 +9469,7 @@ msgstr ""
 msgid "Please provide valid device technology"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1774
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1801
 msgid "Please review the output above for any errors while enabling modules"
 msgstr ""
 "Перед включением модулей,просмотрите выведенную в консоль информацию на "
@@ -9640,7 +9674,7 @@ msgstr "Быстрое создание внутреннего номера"
 msgid "Quick Search '/'"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/components.class.php:1117
+#: amp_conf/htdocs/admin/libraries/components.class.php:1129
 msgid "Quick Select"
 msgstr ""
 
@@ -9710,7 +9744,7 @@ msgstr ""
 "Политика реинвайт для этого устройства, см. документацию Астериск для "
 "деталей."
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1441
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1443
 msgid "ReDownloads all modules that have invalid signatures"
 msgstr "Скачать ещё раз все модули с неверными сигнатурами"
 
@@ -9821,7 +9855,7 @@ msgstr ""
 msgid "Refreshing %s"
 msgstr "Обновление  %s"
 
-#: install.php:557
+#: install.php:601
 msgid "Refreshing GPG Keys..."
 msgstr ""
 
@@ -9861,7 +9895,7 @@ msgstr "Связанный URL"
 msgid "Related URLs"
 msgstr "Связанные URL-ы"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:509
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:511
 msgid "Reload Complete"
 msgstr ""
 
@@ -9948,7 +9982,7 @@ msgstr "Удалена директория"
 msgid "Removing %s"
 msgstr "Удаляется %s"
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:197
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:203
 #, php-format
 msgid "Removing dangling sound symlink %s"
 msgstr ""
@@ -10020,12 +10054,12 @@ msgstr ""
 "этим требованиям, или используются другие ограничения, включая более жёсткие "
 "ограничения, которые делают это правило более мягким по отношению к себе."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1142
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1154
 #, php-format
 msgid "Requires engine %s, you have: %s"
 msgstr "Необходим движок %s, однако в наличсии только %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1144
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1156
 #, php-format
 msgid "Requires one of the following engines: %s; you have: %s"
 msgstr "Требуется один из следующих движков: %s; в наличии же %s"
@@ -10060,16 +10094,20 @@ msgstr ""
 msgid "Restart Setup Wizard"
 msgstr ""
 
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:61
+msgid "Restricted default H.323 (chan_ooh323) to localhost / noload"
+msgstr ""
+
 #: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:402
 msgid "Retrieve Conf Post Custom Script Detected"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:760
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:762
 #, php-format
 msgid "Retrieve conf failed to copy file(s) from a module's agi-bin dir: %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1341
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1353
 msgid "Retrieved Module XML Was Empty"
 msgstr "Запрошеный модуль XML был пустой"
 
@@ -10197,7 +10235,7 @@ msgstr ""
 msgid "Running Asterisk pre from %s module"
 msgstr ""
 
-#: install.php:539
+#: install.php:583
 msgid "Running SQL cleanup..."
 msgstr ""
 
@@ -10318,19 +10356,19 @@ msgstr ""
 msgid "SUSPECT LINK:"
 msgstr "ПОДОЗРИТЕЛЬНАЯ ССЫЛКА:"
 
-#: install.php:577
+#: install.php:621
 msgid "Sangoma Debian Repository GPG Key Expired"
 msgstr ""
 
-#: install.php:577
+#: install.php:621
 msgid "Sangoma Debian Repository GPG Key Expiring Soon"
 msgstr ""
 
-#: install.php:575
+#: install.php:619
 msgid "Sangoma Debian Repository GPG Key Update Failed"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:832
+#: amp_conf/htdocs/admin/config.php:833
 msgid "Sangoma Support"
 msgstr ""
 
@@ -10423,7 +10461,7 @@ msgstr "Безопасность"
 msgid "Security Issue"
 msgstr "Проблемы безопасности"
 
-#: install.php:368
+#: install.php:393
 msgid "Security Notice: Authentication Update Recommended"
 msgstr ""
 
@@ -10435,7 +10473,7 @@ msgstr ""
 msgid "Security Upgradable Packages"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:640
+#: amp_conf/htdocs/admin/config.php:641
 msgid "Security Warning"
 msgstr "Предупреждения безопасности"
 
@@ -10689,7 +10727,7 @@ msgstr ""
 msgid "Setting AUTHTYPE to none consistent with old default"
 msgstr "Установка AUTHTYPE в none следует по-умолчанию как раньше"
 
-#: install.php:506
+#: install.php:550
 msgid "Setting Framework Version..."
 msgstr ""
 
@@ -10701,7 +10739,7 @@ msgstr "Установка MOHDIR в mohmp3 следует по-умолчани
 msgid "Setting Permissions"
 msgstr "Установка прав"
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:202
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:208
 msgid "Setting base permissions..."
 msgstr ""
 
@@ -10736,12 +10774,12 @@ msgstr ""
 msgid "Setting of \"%s\" is (%s)[%s]"
 msgstr ""
 
-#: install.php:532
+#: install.php:576
 #, php-format
 msgid "Setting sbin to the correct location of: %s"
 msgstr "Установка sbin в правильном месте: %s"
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:227
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:233
 msgid "Setting specific permissions..."
 msgstr ""
 
@@ -10876,6 +10914,10 @@ msgstr "Интенсивность"
 msgid "Short for 'Digium Asterisk Hardware Device Interface'"
 msgstr "Аббревиатура для  'Digium Asterisk Hardware Device Interface'"
 
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1440
+msgid "Shortcut for listonlinelicensed, accepts no arguments"
+msgstr ""
+
 #: amp.i18n.php:510
 msgid "Show Language setting"
 msgstr ""
@@ -10896,7 +10938,7 @@ msgstr "Показать только обновляемые"
 msgid "Show system and module updates information on SSH login."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1439
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1441
 msgid "Shows a list of modules that may be updated, accepts no arguments"
 msgstr ""
 "Показывает список модулей,которые могут быть обновлены,  аргументов нет"
@@ -10905,7 +10947,7 @@ msgstr ""
 msgid "Shows the specified context from the dialplan"
 msgstr "Показывает указанный контекст из плана набора"
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1440
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1442
 msgid ""
 "Shows translation information for supplied modules, accepts argument "
 "module[s]"
@@ -10933,6 +10975,7 @@ msgid "Signal RINGING"
 msgstr "Сигнализация вызова (КПВ)"
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1189
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1979
 msgid "Signature"
 msgstr ""
 
@@ -11079,9 +11122,9 @@ msgstr ""
 msgid "Sorry, unable to update settings"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2150
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2239
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2336
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2167
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2256
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2354
 msgid "Specified module not found"
 msgstr "Указаный модуль не найден"
 
@@ -11161,6 +11204,7 @@ msgid "Starting Core FastAGI Server..."
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1268
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2067
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:61
 #: ../core/views/trunks/trunkgrid.php:34
 msgid "Status"
@@ -11249,14 +11293,14 @@ msgstr "Стиль и логотипы"
 msgid "Submit"
 msgstr "Сохранить"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:491
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:493
 msgid ""
 "Successful reload, but could not clear reload flag due to a database error: "
 msgstr ""
 "Благополучно перезагружено, не невозможно завершить процесс ввиду ошибки "
 "базы данных: "
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:186
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:227
 msgid "Successfully reloaded"
 msgstr "Благополучно перезагружено"
 
@@ -11290,18 +11334,18 @@ msgstr ""
 msgid "Switch to Stable and Download and Install %s"
 msgstr "Перейти к стабильной версии, Загрузить и Установить %s"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:709
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:712
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:715
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:711
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:714
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:717
 msgid "Symlink Conflict Resolved"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:546
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:548
 #, php-format
 msgid "Symlink error - %s should be linked to %s, and it isn't a link"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:704
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:706
 msgid "Symlink from modules failed"
 msgstr ""
 
@@ -11631,7 +11675,7 @@ msgstr ""
 msgid "The ExtensionId to fetch"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1098
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1110
 #, php-format
 msgid "The File \"%s\" must exist."
 msgstr "Файл \"%s\" должен существовать"
@@ -11644,7 +11688,7 @@ msgid ""
 "Settings with the Browser Stats setting."
 msgstr ""
 
-#: install.php:579
+#: install.php:623
 #, php-format
 msgid ""
 "The GPG key used to verify packages from deb.freepbx.org repository expired "
@@ -11653,7 +11697,7 @@ msgid ""
 "updategpgkey\" from CLI."
 msgstr ""
 
-#: install.php:580
+#: install.php:624
 #, php-format
 msgid ""
 "The GPG key used to verify packages from deb.freepbx.org will expire in %d "
@@ -11668,7 +11712,7 @@ msgid ""
 "unauthorized connections."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1068
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1080
 #, php-format
 msgid ""
 "The Module Named \"%s\" is required, but yours is broken. You should "
@@ -11677,7 +11721,7 @@ msgstr ""
 "Необходим модуль  \"%s\" , но он повреждён. Переустановите и попробуйте "
 "снова."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1076
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1088
 #, php-format
 msgid ""
 "The Module Named \"%s\" is required, but yours is disabled because it needs "
@@ -11686,17 +11730,17 @@ msgstr ""
 "Необходим модуль  \"%s\", но он отключен,т.к  его необходимо обновить. "
 "Обновите  %s и попробуйте снова."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1072
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1084
 #, php-format
 msgid "The Module Named \"%s\" is required, but yours is disabled."
 msgstr "Необходим модуль  \"%s\" , но он отключен"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1081
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1093
 #, php-format
 msgid "The Module Named \"%s\" is required, yours is not installed."
 msgstr "Необходим модуль  \"%s\" , но он не установлен."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1087
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1099
 #, php-format
 msgid "The Module Named \"%s\" is required."
 msgstr "Необходим модуль  \"%s\" ."
@@ -11726,14 +11770,14 @@ msgstr ""
 "междугороднего номера вы направляете его в первую очередь по более дешевому "
 "маршруту (VoIP транк), затем по более дорогим (линии ТФОП)."
 
-#: amp.i18n.php:288 installlib/installer.class.php:810
+#: amp.i18n.php:288 installlib/installer.class.php:814
 msgid ""
 "The asterisk application to use for conferencing. As the app_meetme Asterisk "
 "application is deprecated and scheduled for removal in Asterisk 21, it's "
 "recommended that it be changed to app_confbridge."
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:138
+#: amp_conf/htdocs/admin/config.php:139
 msgid "The autoloader is damaged. Please run: "
 msgstr "Автозагрузчик повреждён.Пожалуйста запустите:"
 
@@ -11744,7 +11788,7 @@ msgid ""
 "after resolving the error."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1864
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1876
 msgid "The binary unzip is not installed. Unable to work with zip file"
 msgstr "Unzip не установлен.Невозможно работать с zip-файлами"
 
@@ -11893,23 +11937,23 @@ msgstr "Произошли следующие ошибки:"
 msgid "The following error(s) occurred processing the uploaded file: %s"
 msgstr "Следующая ошибка(-и) произошла при загрузке файла: %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:819
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:829
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:849
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:859
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:868
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:878
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:888
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:907
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:917
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:831
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:841
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:861
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:871
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:880
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:890
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:900
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:919
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:929
 msgid "The following error(s) occurred:"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2877
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2898
 msgid "The following modules are disabled because they are broken:"
 msgstr "Следующий модуль отключен ввиду его повреждения:"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2869
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2890
 msgid "The following modules are disabled because they need to be upgraded:"
 msgstr "Следующий модуль отключен так как нуждается в обновлении:"
 
@@ -11918,7 +11962,7 @@ msgstr "Следующий модуль отключен так как нужд�
 msgid "The following modules depend on this one: %s"
 msgstr "Следующие модули зависят от этого модуля:%s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:402
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:410
 msgid ""
 "The following new modules are available for download. Click delete icon on "
 "the right to remove this notice."
@@ -12156,7 +12200,7 @@ msgid ""
 "by just reading ampportal.conf"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2885
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2906
 msgid ""
 "The restapi module is deprecated and functionality is moving to the api "
 "module starting in PBX version 16. If not being used, the restapi module "
@@ -12205,7 +12249,7 @@ msgstr ""
 "сделать исполнением этой команды, то не стоит соверщать это действие, потому "
 "что это повлечёт изменения в конфигурации."
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:928
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:930
 #, php-format
 msgid ""
 "The swap space of your system is too low (%s KB). You should have at least "
@@ -12232,7 +12276,7 @@ msgstr ""
 "Движок подсистемы телефонии, текущее значение: asterisk - это одно из "
 "возможных значений."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1772
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1784
 msgid ""
 "The uploaded file exceeds the MAX_FILE_SIZE directive that was specified in "
 "the HTML form"
@@ -12240,13 +12284,13 @@ msgstr ""
 "Размер загруженного файла превысил  значение директивы MAX_FILE_SIZE,"
 "указанной в HTML-форме"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1769
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1781
 msgid "The uploaded file exceeds the upload_max_filesize directive in php.ini"
 msgstr ""
 "Размер загруженного файла превысил  значение директивы upload_max_filesize , "
 "указанной в php.ini"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1775
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1787
 msgid "The uploaded file was only partially uploaded"
 msgstr "Файлы загружены частично"
 
@@ -12333,13 +12377,13 @@ msgstr ""
 msgid "There are %s conflicting extensions"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:440
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:448
 #, php-format
 msgid "There are %s modules available for online upgrades"
 msgstr "%s модулей можно обновить он-лайн"
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:679
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:468
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:476
 #, php-format
 msgid "There are %s modules vulnerable to security threats"
 msgstr "Имеется  %s модулей, уязвимых к атакам."
@@ -12351,12 +12395,12 @@ msgid ""
 "see the wiki page on module signing for more information:"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:438
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:446
 msgid "There is 1 module available for online upgrade"
 msgstr "Один модуль можно обновить он-лайн"
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:676
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:466
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:474
 msgid "There is 1 module vulnerable to security threats"
 msgstr "Имеется  1 модуль, уязвимый к атакам."
 
@@ -12376,7 +12420,7 @@ msgstr ""
 msgid "There was an error converting extension %s to PJSIP:"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:828
+#: amp_conf/htdocs/admin/config.php:829
 msgid ""
 "There was an error uploading the module tar ball due to its size being "
 "greater than post_max_size {"
@@ -12444,7 +12488,7 @@ msgstr ""
 msgid "This Module has been deprecated"
 msgstr "Этот модуль устарел"
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1773
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1800
 msgid "This action understands somethings may be disabled for a reason."
 msgstr ""
 "Этим действием понимаем, что что-то может быть отключено по какой-то причине."
@@ -12886,7 +12930,7 @@ msgid ""
 "(such as 'bookworm') instead of 'stable'."
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:232
+#: amp_conf/htdocs/admin/config.php:233
 #, php-format
 msgid ""
 "To protect the integrity of your server, you must allow overrides in your "
@@ -12920,7 +12964,7 @@ msgstr ""
 msgid "Transport"
 msgstr "Транспорт"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:692
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:694
 #, php-format
 msgid "Tried to link %s to %s, but %s doesn't exist"
 msgstr ""
@@ -13054,11 +13098,11 @@ msgstr ""
 msgid "Unable to change device driver. Unable to fetch the device"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:876
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:878
 msgid "Unable to connect to Asterisk Manager"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1521
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1533
 #, php-format
 msgid "Unable to connect to servers from URLs provided: %s"
 msgstr "Невозможно подключиться к серверам по указанной ссылке: %s"
@@ -13068,7 +13112,7 @@ msgstr "Невозможно подключиться к серверам по �
 msgid "Unable to create %s config file"
 msgstr "Невозможно создать %s конфигурационный файл"
 
-#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1044 install.php:150
+#: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:1044 install.php:175
 msgid "Unable to create temporary files for GPG update."
 msgstr ""
 
@@ -13091,21 +13135,21 @@ msgstr ""
 msgid "Unable to find an intermediary converter for %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:149
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:190
 #, php-format
 msgid ""
 "Unable to find fwconsole at %s, Consider updating 'sbin Dir' to the location "
 "of fwconsole"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:293
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:299
 #, php-format
 msgid ""
 "Unable to find permissions for %s, is this owned by the PBX? Did you set an "
 "override?"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:869
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:871
 msgid "Unable to find the Asterisk binary"
 msgstr ""
 
@@ -13119,7 +13163,7 @@ msgstr "Невозможно найти класс FreePBX BMO %s"
 msgid "Unable to open file %s"
 msgstr "Невозможно открыть файл %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2400
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2421
 #, php-format
 msgid "Unable to parse %s: %s"
 msgstr ""
@@ -13159,8 +13203,8 @@ msgid "Unable to run crontab"
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Validate.class.php:132
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1557
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1818
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1569
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1830
 #, php-format
 msgid "Unable to save %s"
 msgstr "Невозможно сохранить %s"
@@ -13193,13 +13237,13 @@ msgstr ""
 msgid "Unable to trust the FreePBX Key! -- %s"
 msgstr "Невозможно доверять ключу FreePBX -- %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1590
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1851
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1602
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1863
 #, php-format
 msgid "Unable to work with GPG file, message was: %s"
 msgstr "Невозможно обработать GPG файл, сообщение: %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3169
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3190
 msgid "Unauthorized user"
 msgstr ""
 
@@ -13237,7 +13281,7 @@ msgstr "Неизвестно"
 msgid "Unknown (System updates not run since last reboot)"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1806
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1833
 #, php-format
 msgid "Unknown Command! (%s)"
 msgstr "Неизвестная команда (%s)"
@@ -13247,8 +13291,8 @@ msgstr "Неизвестная команда (%s)"
 msgid "Unknown Error Code %s, Message %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:173
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:178
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:214
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:219
 msgid "Unknown Error. Please Run: fwconsole reload --verbose "
 msgstr ""
 
@@ -13265,7 +13309,7 @@ msgstr ""
 "Неизвестная ошибка при запросе данных таблицы Особый контекст или нет данных "
 "для переноса"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1878
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1890
 #, php-format
 msgid ""
 "Unknown file format of %s for %s, supported formats: tar,tgz,tar.gz,zip,bzip"
@@ -13273,7 +13317,7 @@ msgstr ""
 "Неизвестный формат файла %s для %s, поддерживаются форматы: tar,tgz,tar.gz,"
 "zip,bzip"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1790
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1802
 msgid "Unknown upload error"
 msgstr "Неизвестная ошибка при загрузке"
 
@@ -13301,7 +13345,7 @@ msgstr ""
 msgid "Unsigned"
 msgstr "Неподписано"
 
-#: amp_conf/htdocs/admin/config.php:643
+#: amp_conf/htdocs/admin/config.php:644
 msgid "Unsigned Module(s)"
 msgstr "Неподписанные модули"
 
@@ -13369,6 +13413,11 @@ msgstr ""
 msgid "Update an inbound route on the system"
 msgstr ""
 
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2028
+#, php-format
+msgid "Update available to newer online licensed version (%s)"
+msgstr ""
+
 #: amp_conf/htdocs/admin/libraries/Builtin/SystemUpdates.php:527
 #, php-format
 msgid "Update error: Tried to run '%s', exit code %s"
@@ -13415,9 +13464,9 @@ msgstr "Шаги по обновлению..."
 msgid "Updating prepared settings.."
 msgstr "Подготавливаются установки для обновления.."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2061
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2073
 #: installlib/installcommand.class.php:555
-#: installlib/installcommand.class.php:593
+#: installlib/installcommand.class.php:594
 #, php-format
 msgid "Updating tables %s..."
 msgstr ""
@@ -13811,13 +13860,14 @@ msgid "Verifying GPG..."
 msgstr "GPПроверка G..."
 
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:1268
+#: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:2067
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:58
 #: amp_conf/htdocs/admin/views/module_admin/unable-to-sysupdate.php:490
 #: amp_conf/htdocs/admin/views/module_admin/unable-to-sysupdate.php:522
 msgid "Version"
 msgstr "Версия"
 
-#: install.php:515
+#: install.php:559
 msgid "Version from Framework was empty, cant continue"
 msgstr "Версия структуры не найдена, продолжение невозможно"
 
@@ -14451,7 +14501,7 @@ msgid "You are urged to backup before making any changes."
 msgstr ""
 "Настоятельно рекомендуется сделать резервную копию перед внесением изменений."
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:241
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:282
 #: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:371
 msgid ""
 "You are using the default Asterisk Manager password that is widely known, "
@@ -14519,45 +14569,45 @@ msgstr ""
 msgid "You can't set the default to the default"
 msgstr "Вы не можете установить значение по умолчанию в значение по умолчанию"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3356
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3377
 #, php-format
 msgid "You have %s %s modules"
 msgstr "У Вас  %s %s модулей"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2876
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2897
 #, php-format
 msgid "You have %s broken modules"
 msgstr "У вас %s повреждённых модуля"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2868
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2889
 #, php-format
 msgid "You have %s disabled modules"
 msgstr "У вас отключено %s модулей"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3353
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3374
 #, php-format
 msgid "You have %s tampered files"
 msgstr "У Вас  %s  повреждённых файла"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3344
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3347
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3365
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3368
 #, php-format
 msgid "You have %s unsigned modules"
 msgstr "У Вас %s неподписанных модуля"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2876
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2897
 msgid "You have a broken module"
 msgstr "У вас повреждён модуль"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2884
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2905
 msgid "You have a deprecated module"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2868
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2889
 msgid "You have a disabled module"
 msgstr "У вас тключен модуль"
 
-#: amp_conf/htdocs/admin/config.php:648
+#: amp_conf/htdocs/admin/config.php:649
 msgid ""
 "You have enabled PHP Console in Advanced settings but have not installed the "
 "Chrome Extension or you are not using Chrome"
@@ -14694,8 +14744,8 @@ msgstr ""
 msgid "You should fix the problem or select another file and %s."
 msgstr "Устраните проблему или выберите другой файл и %s."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2870
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2878
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2891
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2899
 msgid "You should go to the module admin page to fix these."
 msgstr "Необходимо зайти в Управление модулями чтобы исправить это."
 
@@ -14707,12 +14757,12 @@ msgid ""
 "unsigned modules' option."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1168
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1180
 #, php-format
 msgid "Your %s version (%s) is incompatible."
 msgstr "Ваша %s версии (%s) несовместима."
 
-#: amp_conf/htdocs/admin/config.php:609
+#: amp_conf/htdocs/admin/config.php:610
 msgid ""
 "Your Zend Configuration is not fully setup. Please recitfy the problem and "
 "reload this page"
@@ -14732,7 +14782,7 @@ msgid "Your browser is out-of-date!"
 msgstr "Ваш браузер устарел!"
 
 #: amp_conf/htdocs/admin/bootstrap.php:283
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:945
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:947
 #, php-format
 msgid ""
 "Your memory_limit, %sM, is set too low and has been increased to %sM. You "
@@ -14742,7 +14792,7 @@ msgstr ""
 "%sM, Вы можете изменить этот параметр в файле php.ini"
 
 #: amp_conf/htdocs/admin/bootstrap.php:285
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:947
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:949
 #, php-format
 msgid ""
 "Your memory_limit, %sM, is set too low and may cause problems. FreePBX is "
@@ -14765,13 +14815,13 @@ msgstr ""
 msgid "Your server [%s] discovered the following security issues:"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:925
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:927
 msgid ""
 "Your system has no swap space. This should be fixed as soon as possible. "
 "Once fixed issue a reload to remove this message"
 msgstr ""
 
-#: install.php:368
+#: install.php:393
 msgid "Your system is using "
 msgstr ""
 
@@ -14869,7 +14919,7 @@ msgstr ""
 "умолчанию - FreePBX"
 
 #: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:243
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3266
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3287
 msgid "altered"
 msgstr "изменён"
 
@@ -14877,7 +14927,7 @@ msgstr "изменён"
 msgid "amportal.conf not writeable"
 msgstr ""
 
-#: install.php:471
+#: install.php:515
 #, php-format
 msgid "an error occured removing the packaged file/directory: %s"
 msgstr "ошибка при удалении файла/директории пакетов  :%s "
@@ -15000,7 +15050,7 @@ msgstr "удалено"
 msgid "description of the setting"
 msgstr ""
 
-#: install.php:404 install.php:424 install.php:435
+#: install.php:429 install.php:449 install.php:460 install.php:474
 #: upgrades/2.6.0beta1/tables.php:317 ../core/install.php:1158
 #: ../core/install.php:1199 ../core/install.php:1241
 msgid "done"
@@ -15013,7 +15063,7 @@ msgstr ""
 "завершено! Перезагрузите FreePBX для обновления всех установок  "
 "Пользовательских Контекстов."
 
-#: install.php:402 install.php:413 install.php:432
+#: install.php:427 install.php:438 install.php:471
 msgid "done, see errors below"
 msgstr "завершено,смотрите информацию об ошибках ниже"
 
@@ -15050,7 +15100,8 @@ msgstr "существующие настройки будут помещены 
 msgid "exists"
 msgstr "существует"
 
-#: upgrades/2.10.0beta3/migration.php:58 upgrades/2.10.0beta3/migration.php:73
+#: install.php:458 upgrades/2.10.0beta3/migration.php:58
+#: upgrades/2.10.0beta3/migration.php:73
 msgid "failed"
 msgstr "с ошибкой"
 
@@ -15059,28 +15110,28 @@ msgstr "с ошибкой"
 msgid "failed reading %s, file not being removed"
 msgstr "ошибка чтения %s, файл не был удалён"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1459
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1630
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1888
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1471
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1642
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1900
 #, php-format
 msgid "failed to delete %s from cache directory after opening module archive."
 msgstr ""
 "невозможно удалить файл %s из каталога кеша модулей после открытия файла "
 "модуля."
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2544
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2550
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2565
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2571
 #, php-format
 msgid "failed to include %s during %s of the %s module."
 msgstr "ошибка добавления  %s во время %s модуля %s"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1454
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1625
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1466
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:1637
 #, php-format
 msgid "failed to open %s module archive into _cache directory."
 msgstr "Невозможно открыть файл модуля %s из каталога _cache."
 
-#: install.php:473
+#: install.php:517
 #, php-format
 msgid "file/directory: %s removed successfully"
 msgstr "файл/директория:%s удален(-а) успешно"
@@ -15094,12 +15145,12 @@ msgstr "список форматов в json"
 msgid "format list as xml"
 msgstr "список форматов в xml"
 
-#: install.php:38
+#: install.php:63
 #, php-format
 msgid "framework couldn't copy file to %s"
 msgstr "платформа  не может копировать файл в %s"
 
-#: install.php:459
+#: install.php:503
 msgid "framework file install done, removing packages from module"
 msgstr "закончена установка файла платформы, удаление пакетов из модуля"
 
@@ -15115,6 +15166,13 @@ msgstr ""
 "Не найдена настройка FreePBX   ZAP2DAHDICOMPAT, что-то повреждено в "
 "конфигурационной базе данных?"
 
+#: install.php:463
+#, php-format
+msgid ""
+"fwconsole at %s must be a root-owned file, not a symlink. Re-run the "
+"framework install as root."
+msgstr ""
+
 #: amp_conf/htdocs/admin/libraries/Api/Gql/Modules.php:158
 msgid "fwconsole command"
 msgstr ""
@@ -15123,7 +15181,7 @@ msgstr ""
 msgid "fwconsole convert2pjsip -a."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:161
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:202
 #, php-format
 msgid "fwconsole is not executable at %s"
 msgstr ""
@@ -15152,7 +15210,7 @@ msgstr ""
 msgid "has one or more conflicts"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:245
+#: amp_conf/htdocs/admin/config.php:246
 #, php-format
 msgid ""
 "htaccess files help protect the integrity of your server. Please make sure "
@@ -15163,7 +15221,7 @@ msgstr ""
 "пути к файлам и каталогам корректно  защищены. Для дополнительной информации "
 "смотрите:%s"
 
-#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:224
+#: amp_conf/htdocs/admin/libraries/Console/Chown.class.php:230
 #, php-format
 msgid "in %d seconds"
 msgstr ""
@@ -15172,7 +15230,7 @@ msgstr ""
 msgid "insert"
 msgstr "вставить"
 
-#: install.php:395
+#: install.php:420
 #, php-format
 msgid "installing files to %s.."
 msgstr "установка файлов в %s.."
@@ -15411,7 +15469,7 @@ msgstr ""
 msgid "password"
 msgstr "Пароль FOP"
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:793
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:795
 #, php-format
 msgid "php reported: '%s' after copy or unlink attempt!"
 msgstr ""
@@ -15478,7 +15536,7 @@ msgid ""
 "softwitch with out it. Error: %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:704
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:706
 #, php-format
 msgid ""
 "retrieve_conf failed to sym link: %s<br \\>This can result in FATAL failures "
@@ -15488,9 +15546,9 @@ msgid ""
 "customization."
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:709
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:712
-#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:715
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:711
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:714
+#: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:717
 #, php-format
 msgid ""
 "retrieve_conf resolved a symlink with %s<br \\>This is a notice to let you "
@@ -15498,7 +15556,7 @@ msgid ""
 "to do"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3331
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3352
 msgid "revoked"
 msgstr "отозван"
 
@@ -15548,7 +15606,7 @@ msgstr ""
 msgid "status of automatic updates"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3329
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3350
 msgid "tampered"
 msgstr "повреждённый"
 
@@ -15587,8 +15645,8 @@ msgstr ""
 "попытаемся указать ключевое значение [%s] в [%s] при неинициализированных "
 "установках"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3330
-#: install.php:579 install.php:580
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3351
+#: install.php:623 install.php:624
 msgid "unknown"
 msgstr "неизвестный"
 
@@ -15603,11 +15661,11 @@ msgid "unrecognized rule: %s discarding"
 msgstr "неизвестное правило:%s отклоняется"
 
 #: amp_conf/htdocs/admin/libraries/BMO/GPG.class.php:197
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3328
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3349
 msgid "unsigned"
 msgstr "неподписанный"
 
-#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3327
+#: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:3348
 msgid "untrusted"
 msgstr "недоверенный"
 
