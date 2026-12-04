@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-18 06:58+0000\n"
+"POT-Creation-Date: 2026-12-04 10:05+0000\n"
 "PO-Revision-Date: 2016-03-08 06:00+0200\n"
 "Last-Translator: Andrew <andrew.nagy@the159.com>\n"
 "Language-Team: Russian <http://weblate.freepbx.org/projects/freepbx/"
@@ -819,9 +819,9 @@ msgstr ""
 msgid "ALL SECTIONS"
 msgstr "ВСЕ СЕКЦИИ"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:182
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:195
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:219
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:223
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:236
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:260
 #, php-format
 msgid "AMI failure details:"
 msgstr "Ошибка AMI детальней:"
@@ -1911,7 +1911,7 @@ msgstr ""
 msgid "Browser Stats"
 msgstr ""
 
-#: install.php:358
+#: install.php:363
 msgid "Building Packaged Scripts..."
 msgstr ""
 
@@ -2341,7 +2341,7 @@ msgstr ""
 msgid "Cannot trust null key!"
 msgstr ""
 
-#: install.php:302
+#: install.php:307
 msgid "Cant Find Framework XML"
 msgstr "Невозможно найти XML-фреймворк"
 
@@ -2684,11 +2684,11 @@ msgstr ""
 msgid "Common utilities"
 msgstr "Общие утилиты"
 
-#: install.php:296
+#: install.php:301
 msgid "Compressing Framework CSS..."
 msgstr ""
 
-#: install.php:287
+#: install.php:292
 msgid "Compressing Web Files"
 msgstr ""
 
@@ -3369,7 +3369,7 @@ msgstr "Файл отладки"
 msgid "Default"
 msgstr "По умолчанию"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:203
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:244
 #: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:356
 msgid "Default Asterisk Manager Password Used"
 msgstr "Используется дефолтный пароль для AMI"
@@ -4192,8 +4192,8 @@ msgstr "Пока не знаю о модуле.Мне это  необходим
 #: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2041
 #: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2114
 #: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2264
-#: amp_conf/htdocs/admin/page.modules.php:395 install.php:292 install.php:298
-#: install.php:319 install.php:354 install.php:360 install.php:367
+#: amp_conf/htdocs/admin/page.modules.php:395 install.php:297 install.php:303
+#: install.php:324 install.php:359 install.php:365 install.php:372
 #: installlib/installcommand.class.php:554
 #: installlib/installcommand.class.php:592 ../core/install.php:270
 #: ../core/install.php:979
@@ -4893,7 +4893,7 @@ msgstr ""
 msgid "Error uninstalling core reason(s): %s"
 msgstr ""
 
-#: install.php:369
+#: install.php:374
 #, php-format
 msgid "Error updating GPG Keys: %s"
 msgstr ""
@@ -5212,19 +5212,19 @@ msgstr "АЬАЬ"
 msgid "FOP Web Root Dir"
 msgstr "Корневая директория вэб для FOP"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:193
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:234
 #, php-format
 msgid "Failed changing AMI password to [%s], internal failure details follow:"
 msgstr ""
 "Не удалось изменить пароль AMI для [%s], детали внутренней ошибки ниже:"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:180
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:221
 #, php-format
 msgid "Failed changing AMI user to [%s], internal failure details follow:"
 msgstr ""
 "Не удалось изменить пользователя AMI для [%s], детали внутренней ошибки ниже:"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:217
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:258
 #, php-format
 msgid ""
 "Failed changing AMI writetimout to [%s], internal failure details follow:"
@@ -5296,7 +5296,7 @@ msgstr ""
 msgid "Failed to read manager file to add writetimeout"
 msgstr "Ошибка чтения файла менеджера для добавления таймаута записи"
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:234
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:275
 msgid ""
 "Failed to reload AMI, manual reload will be necessary, try: [asterisk -rx "
 "'module reload manager']"
@@ -6941,7 +6941,7 @@ msgid ""
 msgstr ""
 "Внутренняя ошибка.Функция getVersion не соответствовала версии платформы."
 
-#: install.php:316
+#: install.php:321
 msgid ""
 "Internal Error. Function install_getversion did not match the Framework "
 "version, even after it was suppose to be applied"
@@ -9687,7 +9687,7 @@ msgstr ""
 msgid "Refreshing %s"
 msgstr "Обновление  %s"
 
-#: install.php:364
+#: install.php:369
 msgid "Refreshing GPG Keys..."
 msgstr ""
 
@@ -9917,6 +9917,10 @@ msgstr ""
 msgid "Restart Setup Wizard"
 msgstr ""
 
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:59
+msgid "Restricted default H.323 (chan_ooh323) to localhost / noload"
+msgstr ""
+
 #: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:387
 msgid "Retrieve Conf Post Custom Script Detected"
 msgstr ""
@@ -10053,7 +10057,7 @@ msgstr ""
 msgid "Running Asterisk pre from %s module"
 msgstr ""
 
-#: install.php:346
+#: install.php:351
 msgid "Running SQL cleanup..."
 msgstr ""
 
@@ -10529,7 +10533,7 @@ msgstr ""
 msgid "Setting AUTHTYPE to none consistent with old default"
 msgstr "Установка AUTHTYPE в none следует по-умолчанию как раньше"
 
-#: install.php:313
+#: install.php:318
 msgid "Setting Framework Version..."
 msgstr ""
 
@@ -10576,7 +10580,7 @@ msgstr ""
 msgid "Setting of \"%s\" is (%s)[%s]"
 msgstr ""
 
-#: install.php:339
+#: install.php:344
 #, php-format
 msgid "Setting sbin to the correct location of: %s"
 msgstr "Установка sbin в правильном месте: %s"
@@ -11096,7 +11100,7 @@ msgstr ""
 "Благополучно перезагружено, не невозможно завершить процесс ввиду ошибки "
 "базы данных: "
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:148
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:189
 msgid "Successfully reloaded"
 msgstr "Благополучно перезагружено"
 
@@ -12864,7 +12868,7 @@ msgstr ""
 msgid "Unable to find an intermediary converter for %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:111
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:152
 #, php-format
 msgid ""
 "Unable to find fwconsole at %s, Consider updating 'sbin Dir' to the location "
@@ -13015,8 +13019,8 @@ msgstr "Неизвестная команда (%s)"
 msgid "Unknown Error Code %s, Message %s"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:135
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:140
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:176
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:181
 msgid "Unknown Error. Please Run: fwconsole reload --verbose "
 msgstr ""
 
@@ -13578,7 +13582,7 @@ msgstr "GPПроверка G..."
 msgid "Version"
 msgstr "Версия"
 
-#: install.php:322
+#: install.php:327
 msgid "Version from Framework was empty, cant continue"
 msgstr "Версия структуры не найдена, продолжение невозможно"
 
@@ -14215,7 +14219,7 @@ msgid "You are urged to backup before making any changes."
 msgstr ""
 "Настоятельно рекомендуется сделать резервную копию перед внесением изменений."
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:203
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:244
 #: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:356
 msgid ""
 "You are using the default Asterisk Manager password that is widely known, "
@@ -14634,7 +14638,7 @@ msgstr "изменён"
 msgid "amportal.conf not writeable"
 msgstr ""
 
-#: install.php:278
+#: install.php:283
 #, php-format
 msgid "an error occured removing the packaged file/directory: %s"
 msgstr "ошибка при удалении файла/директории пакетов  :%s "
@@ -14836,7 +14840,7 @@ msgstr "ошибка добавления  %s во время %s модуля %s
 msgid "failed to open %s module archive into _cache directory."
 msgstr "Невозможно открыть файл модуля %s из каталога _cache."
 
-#: install.php:280
+#: install.php:285
 #, php-format
 msgid "file/directory: %s removed successfully"
 msgstr "файл/директория:%s удален(-а) успешно"
@@ -14855,7 +14859,7 @@ msgstr "список форматов в xml"
 msgid "framework couldn't copy file to %s"
 msgstr "платформа  не может копировать файл в %s"
 
-#: install.php:266
+#: install.php:271
 msgid "framework file install done, removing packages from module"
 msgstr "закончена установка файла платформы, удаление пакетов из модуля"
 
@@ -14875,7 +14879,7 @@ msgstr ""
 msgid "fwconsole command"
 msgstr ""
 
-#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:123
+#: amp_conf/htdocs/admin/libraries/BMO/Framework.class.php:164
 #, php-format
 msgid "fwconsole is not executable at %s"
 msgstr ""
