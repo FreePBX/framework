@@ -54,8 +54,8 @@ $usd = ($unsigned_module_emails=="disabled")?"checked":"";
 ?>
 <?php if($sysUpdate->canDoSystemUpdates()) { ?>
     <div class='row' style='padding-top: .25em'>
-      <div class='col-xs-5 col-sm-4 col-md-3 pd'><?php echo _("Automatic System Updates"); ?></div>
-	  <div class='col-xs-7 col-sm-8 col-md-9'>
+      <div class='col-sm-4 col-md-3 pd'><?php echo _("Automatic System Updates"); ?></div>
+	  <div class='col-sm-8 col-md-9'>
 	    <span class='radioset'>
           <input type='radio' name='auto_system_updates' id='asyse' <?php echo $asue; ?> value='enabled' <?php echo $sysUpdateDisabled?>>
           <label for='asyse'><?php echo $ena; ?></label>
@@ -68,8 +68,8 @@ $usd = ($unsigned_module_emails=="disabled")?"checked":"";
     </div>
 <?php } ?>
 	<div class='row' style='padding-top: .25em'>
-      <div class='col-xs-5 col-sm-4 col-md-3 pd'><?php echo _("Automatic Module Updates"); ?></div>
-	  <div class='col-xs-7 col-sm-8 col-md-9'>
+      <div class='col-sm-4 col-md-3 pd'><?php echo _("Automatic Module Updates"); ?></div>
+	  <div class='col-sm-8 col-md-9'>
 	    <span class='radioset'>
           <input type='radio' name='auto_module_updates' id='amode' <?php echo $amue; ?> value='enabled'>
           <label for='amode'><?php echo $ena; ?></label>
@@ -82,8 +82,8 @@ $usd = ($unsigned_module_emails=="disabled")?"checked":"";
     </div>
 
 			<div class='row' style='padding-top: .25em'>
-      <div class='col-xs-5 col-sm-4 col-md-3 pd'><?php echo _("Automatic Module Security Updates"); ?></div>
-	  <div class='col-xs-7 col-sm-8 col-md-9'>
+      <div class='col-sm-4 col-md-3 pd'><?php echo _("Automatic Module Security Updates"); ?></div>
+	  <div class='col-sm-8 col-md-9'>
 	    <span class='radioset'>
           <input type='radio' name='auto_module_security_updates' id='asmode' <?php echo $amsue; ?> value='enabled'>
           <label for='asmode'><?php echo $ena; ?></label>
@@ -94,8 +94,8 @@ $usd = ($unsigned_module_emails=="disabled")?"checked":"";
     </div>
 
 					<div class='row' style='padding-top: .25em'>
-      <div class='col-xs-5 col-sm-4 col-md-3 pd'><?php echo _("Send Security Emails For Unsigned Modules"); ?></div>
-	  <div class='col-xs-7 col-sm-8 col-md-9'>
+      <div class='col-sm-4 col-md-3 pd'><?php echo _("Send Security Emails For Unsigned Modules"); ?></div>
+	  <div class='col-sm-8 col-md-9'>
 	    <span class='radioset'>
           <input type='radio' name='unsigned_module_emails' id='use' <?php echo $use; ?> value='enabled'>
           <label for='use'><?php echo $ena; ?></label>
@@ -106,8 +106,8 @@ $usd = ($unsigned_module_emails=="disabled")?"checked":"";
     </div>
 
 	<div class='row' style='padding-top: .25em'>
-      <div class='col-xs-5 col-sm-4 col-md-3 pd'><?php echo _("Check for Updates every"); ?></div>
-	  <div class='col-xs-7 col-sm-3'>
+      <div class='col-sm-4 col-md-3 pd'><?php echo _("Check for Updates every"); ?></div>
+	  <div class='col-sm-3 col-md-3 col-3'>
         <select class='form-control' id='update_every' name='update_every'>
 <?php
 $days = [
