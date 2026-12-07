@@ -260,6 +260,9 @@ if (isset($bootstrap_settings['skip_astman']) && $bootstrap_settings['skip_astma
 //Because BMO was moved upward we have to inject this lower
 FreePBX::create()->astman = $astman;
 $nt = notifications::create();
+if (method_exists(\FreePBX::Framework(), 'syncAsteriskRestartWarning')) {
+	\FreePBX::Framework()->syncAsteriskRestartWarning();
+}
 
 //include gui functions + auth if nesesarry
 // If set to freepbx_auth but we are in a cli mode, then don't bother authenticating either way.

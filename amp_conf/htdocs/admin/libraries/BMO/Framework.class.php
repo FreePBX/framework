@@ -62,6 +62,74 @@ class Framework extends FreePBX_Helpers implements BMO {
 		}
 		return true;
 	}
+
+	/**
+	 * FREEI-3153: framework 17.0.35 and core 17.0.19 apply on the next Asterisk start.
+	 * Keep a dashboard warning until this Asterisk process is newer than both installs.
+	 */
+	public function syncAsteriskRestartWarning() {
+		$nt = $this->freepbx->Notifications;
+		$id = 'AST_RESTART';
+		$modules = $this->freepbx->Modules;
+		$framework = $modules->getInfo('framework');
+		$core = $modules->getInfo('core');
+		$frameworkVersion = $framework['framework']['version'] ?? '';
+		$coreVersion = $core['core']['version'] ?? '';
+		$needsRestart = ($frameworkVersion !== '' && $coreVersion !== '' && version_compare($frameworkVersion, '17.0.35', '>=') && version_compare($coreVersion, '17.0.19', '>='));
+
+		if ($needsRestart) {
+			$webroot = rtrim((string) $this->freepbx->Config->get('AMPWEBROOT'), '/');
+			$installedAt = 0;
+			foreach ([$webroot.'/admin/modules/framework/module.xml', $webroot.'/admin/modules/core/module.xml'] as $moduleFile) {
+				if (is_file($moduleFile)) {
+					$installedAt = max($installedAt, (int) filemtime($moduleFile));
+				}
+			}
+			$startedAt = $this->asteriskStartedAt();
+			if ($startedAt !== null && $installedAt > 0 && $startedAt >= $installedAt) {
+				$needsRestart = false;
+			}
+		}
+
+		if (!$needsRestart) {
+			if ($nt->exists('framework', $id)) {
+				$nt->delete('framework', $id);
+			}
+			return;
+		}
+		$displayText = _('Security release (CVSS 9.8), restart required');
+		$extendedText = _('Framework 17.0.35 and Core 17.0.19 are a security release (CVSS 9.8). Restart Asterisk for this release to take effect. From the Linux CLI, run fwconsole restart.');
+		$sth = $this->freepbx->Database->prepare('SELECT level, display_text, extended_text FROM notifications WHERE module = :module AND id = :id');
+		$sth->execute([':module' => 'framework', ':id' => $id]);
+		$existing = $sth->fetch(\PDO::FETCH_ASSOC);
+		if ($existing && (int) $existing['level'] === \FreePBX\Notifications::TYPE_SECURITY && $existing['display_text'] === $displayText && $existing['extended_text'] === $extendedText) {
+			return;
+		}
+		$nt->add_security('framework', $id, $displayText, $extendedText, '', false, false);
+	}
+
+	/**
+	 * Unix time when the running Asterisk process started, or null if it is not running.
+	 */
+	private function asteriskStartedAt() {
+		$pidList = trim((string) @shell_exec('/usr/bin/pidof asterisk'));
+		if ($pidList === '') {
+			return null;
+		}
+		$pid = (int) explode(' ', $pidList)[0];
+		$stat = @file_get_contents('/proc/'.$pid.'/stat');
+		$uptime = @file_get_contents('/proc/uptime');
+		if ($stat === false || $uptime === false || !preg_match('/\)\s+(.*)$/', $stat, $match)) {
+			return null;
+		}
+		$fields = preg_split('/\s+/', trim($match[1]));
+		if (!isset($fields[19])) {
+			return null;
+		}
+		$uptimeSeconds = (float) $uptime;
+		$startedAgo = $uptimeSeconds - ((int) $fields[19] / 100);
+		return time() - (int) $startedAgo;
+	}
 	public function uninstall() {
 	}
 	public function backup() {
