@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AMP_1.10.008\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 05:37-0500\n"
+"POT-Creation-Date: 2026-12-14 01:55-0500\n"
 "PO-Revision-Date: 2017-03-13 18:33+0200\n"
 "Last-Translator: Nicolas <freepbx@riendeau.org>\n"
 "Language-Team: French <http://weblate.freepbx.org/projects/freepbx/framework/"
@@ -485,7 +485,7 @@ msgstr "%s est une marque de commerce enregistrée de"
 msgid "%s is a symbolic link, failed to unlink!"
 msgstr ""
 
-#: ../core/functions.inc.php:567
+#: ../core/functions.inc.php:568
 #, php-format
 msgid "%s is already in use sip.conf. Can not continue"
 msgstr "%s est déjà utilisé dans sip.conf. Impossible de continuer"
@@ -647,11 +647,11 @@ msgstr ""
 msgid "1 RPM available for upgrade"
 msgstr ""
 
-#: ../core/views/routing/form.php:717 ../core/views/trunks/trunk_footer.php:59
+#: ../core/views/routing/form.php:718 ../core/views/trunks/trunk_footer.php:59
 msgid "10 Digit Patterns"
 msgstr "Modèles de 10 chiffres"
 
-#: ../core/views/routing/form.php:719 ../core/views/trunks/trunk_footer.php:61
+#: ../core/views/routing/form.php:720 ../core/views/trunks/trunk_footer.php:61
 msgid "11 Digit Patterns"
 msgstr "Modèles de 11 chiffres"
 
@@ -660,7 +660,7 @@ msgstr "Modèles de 11 chiffres"
 msgid "404 Not found (%s)"
 msgstr "404 Non trouvé (%s)"
 
-#: ../core/views/routing/form.php:715 ../core/views/trunks/trunk_footer.php:57
+#: ../core/views/routing/form.php:716 ../core/views/trunks/trunk_footer.php:57
 msgid "7 Digit Patterns"
 msgstr "Modèles de 7 chiffres"
 
@@ -713,7 +713,7 @@ msgstr ""
 "La nouvelle version %s plus récente que %s est requise. Celle installée est "
 "%s"
 
-#: ../core/views/routing/form.php:50
+#: ../core/views/routing/form.php:51
 msgid ""
 "A Dial Pattern is a unique set of digits that will select this route and "
 "send the call to the designated trunks. If a dialed pattern matches this "
@@ -738,11 +738,11 @@ msgid ""
 "this after a reload has been removed"
 msgstr ""
 
-#: ../core/functions.inc.php:4993
+#: ../core/functions.inc.php:5003
 msgid "A description for this DID, such as \"Fax\""
 msgstr "Une description pour ce SDA, comme\"Télécopieur\""
 
-#: ../core/functions.inc.php:4994
+#: ../core/functions.inc.php:5004
 msgid ""
 "A direct DID that is associated with this extension. The DID should be in "
 "the same format as provided by the provider (e.g. full number, 4 digits for "
@@ -776,7 +776,7 @@ msgstr ""
 msgid "A route for this DID/CID already exists!"
 msgstr "Une route pour ce DID/CID existe déjà!"
 
-#: ../core/Core.class.php:3200 ../core/functions.inc.php:4360
+#: ../core/Core.class.php:3200 ../core/functions.inc.php:4374
 #, php-format
 msgid "A route with this DID/CID: %s/%s already exists"
 msgstr "Une route pour ce SDA/CID: %s/%s existe déjà"
@@ -785,7 +785,7 @@ msgstr "Une route pour ce SDA/CID: %s/%s existe déjà"
 msgid "A useful description describing this channel"
 msgstr "La description du canal"
 
-#: ../core/functions.inc.php:4881
+#: ../core/functions.inc.php:4891
 msgid "A user will enter this password when logging onto a device."
 msgstr ""
 "Un utilisateur entrera ce mot de passe pour s'identifier sur un périphérique."
@@ -885,11 +885,11 @@ msgstr ""
 msgid "Account Code for this extension"
 msgstr ""
 
-#: ../core/functions.inc.php:4921
+#: ../core/functions.inc.php:4931
 msgid "Accountcode"
 msgstr ""
 
-#: ../core/functions.inc.php:4921
+#: ../core/functions.inc.php:4931
 #: ../core/functions.inc/drivers/Dahdi.class.php:144
 #: ../core/functions.inc/drivers/Iax2.class.php:147
 #: ../core/functions.inc/drivers/Sip.class.php:481
@@ -935,12 +935,12 @@ msgstr ""
 msgid "Add"
 msgstr "Ajout"
 
-#: ../core/functions.inc.php:5204
+#: ../core/functions.inc.php:5214
 #, php-format
 msgid "Add %s Device"
 msgstr "Ajout terminal %s"
 
-#: ../core/functions.inc.php:5206
+#: ../core/functions.inc.php:5216
 #, php-format
 msgid "Add %s Extension"
 msgstr "Ajout Extension %s"
@@ -967,19 +967,19 @@ msgstr ""
 msgid "Add Device"
 msgstr "Ajouter un dispositif"
 
-#: ../core/functions.inc.php:4870 ../core/functions.inc.php:5244
-#: ../core/functions.inc.php:5263 ../core/page.ampusers.php:153
+#: ../core/functions.inc.php:4880 ../core/functions.inc.php:5254
+#: ../core/functions.inc.php:5273 ../core/page.ampusers.php:153
 #: ../core/page.ampusers.php:176 ../core/page.extensions.php:29
 #: ../core/page.extensions.php:114 ../core/views/rnav.php:9
 msgid "Add Extension"
 msgstr "Ajouter un poste"
 
-#: ../core/functions.inc.php:4995
+#: ../core/functions.inc.php:5005
 msgid "Add Inbound CID"
 msgstr "Ajout CID Sortant"
 
 # #### Ancien Message DID, plus utilise par DID mais peut-etre par d'autres!
-#: ../core/functions.inc.php:4994
+#: ../core/functions.inc.php:5004
 msgid "Add Inbound DID"
 msgstr "Ajouter une SDA"
 
@@ -1025,22 +1025,22 @@ msgstr "Ajout Route"
 msgid "Add Trunk"
 msgstr "Ajout Trunk"
 
-#: ../core/functions.inc.php:4872 ../core/functions.inc.php:5232
-#: ../core/functions.inc.php:5265 ../core/page.users.php:51
+#: ../core/functions.inc.php:4882 ../core/functions.inc.php:5242
+#: ../core/functions.inc.php:5275 ../core/page.users.php:51
 #: ../core/views/ampusers/bootnav.php:2 ../core/views/rnav.php:44
 #: ../core/views/rnav.php:58
 msgid "Add User"
 msgstr "Ajout Utilisateur"
 
-#: ../core/functions.inc.php:4849
+#: ../core/functions.inc.php:4859
 msgid "Add User/Extension"
 msgstr "Ajout Utilisateur/Extension"
 
-#: ../core/functions.inc.php:5158
+#: ../core/functions.inc.php:5168
 msgid "Add Virtual Extension"
 msgstr "Ajout poste virtuel"
 
-#: ../core/functions.inc.php:4995
+#: ../core/functions.inc.php:5005
 msgid ""
 "Add a CID for more specific DID + CID routing. A DID must be specified in "
 "the above Add DID box. In addition to standard dial sequences, you can also "
@@ -1073,7 +1073,7 @@ msgstr ""
 msgid "Additional Information"
 msgstr "Information complémentaire"
 
-#: ../core/views/routing/form.php:38
+#: ../core/views/routing/form.php:39
 msgid "Additional Settings"
 msgstr "Paramètres complémentaires"
 
@@ -1089,7 +1089,7 @@ msgstr ""
 msgid "Address to bind to. Default is ::"
 msgstr ""
 
-#: ../core/functions.inc.php:5133
+#: ../core/functions.inc.php:5143
 msgid "Adhoc"
 msgstr "Adhoc"
 
@@ -1301,7 +1301,7 @@ msgstr ""
 msgid "Alt for Left Logo"
 msgstr ""
 
-#: ../core/functions.inc.php:4767
+#: ../core/functions.inc.php:4777
 #: ../core/functions.inc/drivers/PJSip.class.php:346
 msgid "Always"
 msgstr "Toujours"
@@ -1369,7 +1369,7 @@ msgid ""
 "and also remove the 'ssh' account as soon as possible"
 msgstr ""
 
-#: ../core/functions.inc.php:5007
+#: ../core/functions.inc.php:5017
 msgid "Any DID"
 msgstr "Tout SDA"
 
@@ -1432,7 +1432,7 @@ msgstr ""
 msgid "Asked for raw contents of a file, but was never asked to read a file"
 msgstr ""
 
-#: ../core/functions.inc.php:4991
+#: ../core/functions.inc.php:5001
 msgid "Assigned DID/CID"
 msgstr "SDA/CID associé"
 
@@ -1448,7 +1448,7 @@ msgstr "Mini serveur HTTP intégré d'Asterisk"
 msgid "Asterisk Details"
 msgstr ""
 
-#: amp.i18n.php:252 ../core/functions.inc.php:4959 ../core/install.php:460
+#: amp.i18n.php:252 ../core/functions.inc.php:4969 ../core/install.php:460
 msgid "Asterisk Dial Options"
 msgstr "Options de composition d'Asterisk"
 
@@ -1865,12 +1865,12 @@ msgstr ""
 msgid "Bundle"
 msgstr ""
 
-#: ../core/functions.inc.php:860 ../core/functions.inc.php:4231
-#: ../core/functions.inc.php:5062
+#: ../core/functions.inc.php:860 ../core/functions.inc.php:4242
+#: ../core/functions.inc.php:5072
 msgid "Busy"
 msgstr "Occupé"
 
-#: ../core/functions.inc.php:5061
+#: ../core/functions.inc.php:5071
 msgid "Busy Voicemail if Enabled"
 msgstr ""
 
@@ -1915,7 +1915,7 @@ msgstr "Répertoire CGI"
 msgid "CID"
 msgstr "ID Appelant"
 
-#: ../core/functions.inc.php:4916
+#: ../core/functions.inc.php:4926
 msgid "CID Num Alias"
 msgstr "Numéro alias du CID"
 
@@ -1923,8 +1923,8 @@ msgstr "Numéro alias du CID"
 msgid "CID Options"
 msgstr "Options CID"
 
-#: ../core/functions.inc.php:5054 ../core/functions.inc.php:5063
-#: ../core/functions.inc.php:5068
+#: ../core/functions.inc.php:5064 ../core/functions.inc.php:5073
+#: ../core/functions.inc.php:5078
 msgid "CID Prefix"
 msgstr "Préfixe de l'ID appelant"
 
@@ -1962,7 +1962,7 @@ msgstr ""
 msgid "Calendar Mode"
 msgstr ""
 
-#: ../core/functions.inc.php:4971
+#: ../core/functions.inc.php:4981
 msgid "Call Forward Ring Time"
 msgstr ""
 
@@ -2017,11 +2017,11 @@ msgid ""
 "their priorities are also the same."
 msgstr ""
 
-#: ../core/functions.inc.php:4987
+#: ../core/functions.inc.php:4997
 msgid "Call Screening"
 msgstr "Filtrage d'appel"
 
-#: ../core/functions.inc.php:4987
+#: ../core/functions.inc.php:4997
 msgid ""
 "Call Screening requires external callers to say their name, which will be "
 "played back to the user and allow the user to accept or reject the call.  "
@@ -2038,11 +2038,11 @@ msgstr ""
 msgid "Call Seize"
 msgstr ""
 
-#: ../core/functions.inc.php:4985
+#: ../core/functions.inc.php:4995
 msgid "Call Waiting"
 msgstr "Appel en attente"
 
-#: ../core/functions.inc.php:4986
+#: ../core/functions.inc.php:4996
 msgid "Call Waiting Tone"
 msgstr ""
 
@@ -2066,7 +2066,7 @@ msgid ""
 "(caller or callee) determines the policy"
 msgstr ""
 
-#: ../core/functions.inc.php:5036
+#: ../core/functions.inc.php:5046
 msgid ""
 "Call recording policy priority relative to other extensions when there is a "
 "conflict between an extension wanting recording and the other not wanting "
@@ -2074,7 +2074,7 @@ msgid ""
 "(caller or callee) determines the policy."
 msgstr ""
 
-#: ../core/views/routing/form.php:526
+#: ../core/views/routing/form.php:527
 msgid "Call successful"
 msgstr ""
 
@@ -2107,7 +2107,7 @@ msgstr "Numéro CID"
 msgid "Caller Name"
 msgstr "Nom de l'appelant"
 
-#: ../core/views/routing/form.php:78 ../core/views/trunks/trunk_header.php:103
+#: ../core/views/routing/form.php:79 ../core/views/trunks/trunk_header.php:103
 #: ../core/views/trunks/trunkgrid.php:33
 msgid "CallerID"
 msgstr "ID appelant"
@@ -2116,7 +2116,7 @@ msgstr "ID appelant"
 msgid "CallerID Number"
 msgstr "Numéro de l'appelant"
 
-#: ../core/views/routing/form.php:67
+#: ../core/views/routing/form.php:68
 msgid "CallerID:"
 msgstr ""
 
@@ -2473,7 +2473,7 @@ msgid ""
 "a notice on any module page that is not correctly verified."
 msgstr ""
 
-#: ../core/views/routing/form.php:470
+#: ../core/views/routing/form.php:471
 msgid "Choose File"
 msgstr ""
 
@@ -2555,7 +2555,7 @@ msgstr "URI du client"
 
 #: amp_conf/htdocs/admin/libraries/Builtin/BMore.php:1116
 #: amp_conf/htdocs/admin/views/footer.php:106
-#: ../core/views/routing/form.php:742 ../core/views/trunks/trunk_footer.php:78
+#: ../core/views/routing/form.php:743 ../core/views/trunks/trunk_footer.php:78
 msgid "Close"
 msgstr "Fermé"
 
@@ -2642,7 +2642,7 @@ msgstr ""
 msgid "Confirm Password"
 msgstr ""
 
-#: ../core/functions.inc.php:4899
+#: ../core/functions.inc.php:4909
 msgid "Conflicting Extensions"
 msgstr "Conflit d'extensions"
 
@@ -2665,7 +2665,7 @@ msgstr ""
 msgid "Confusing statement. Not sure what you want to do"
 msgstr ""
 
-#: ../core/functions.inc.php:859 ../core/functions.inc.php:4230
+#: ../core/functions.inc.php:859 ../core/functions.inc.php:4241
 msgid "Congestion"
 msgstr "Congestion"
 
@@ -2973,7 +2973,7 @@ msgid ""
 "Cron line added didn't remain in crontab on final check. Check %s for reason."
 msgstr ""
 
-#: ../core/functions.inc.php:4959
+#: ../core/functions.inc.php:4969
 msgid ""
 "Cryptic Asterisk Dial Options, check to customize for this extension or un-"
 "check to use system defaults set in Advanced Options. These will not apply "
@@ -3114,11 +3114,11 @@ msgstr ""
 msgid "DID"
 msgstr "DID"
 
-#: ../core/functions.inc.php:5003
+#: ../core/functions.inc.php:5013
 msgid "DID / CID"
 msgstr "DID / CID"
 
-#: ../core/functions.inc.php:4993
+#: ../core/functions.inc.php:5003
 msgid "DID Description"
 msgstr "Description DID"
 
@@ -3254,7 +3254,7 @@ msgstr "Débogage"
 msgid "Debug File"
 msgstr "Fichier de débogage"
 
-#: ../core/functions.inc.php:4765 ../core/functions.inc.php:4766
+#: ../core/functions.inc.php:4775 ../core/functions.inc.php:4776
 #: ../core/views/did/advanced_form.php:10 ../core/views/trunks/pjsip.php:147
 #: ../core/views/trunks/pjsip.php:1081
 msgid "Default"
@@ -3265,7 +3265,7 @@ msgstr "Par défaut"
 msgid "Default Asterisk Manager Password Used"
 msgstr "Le mot de passe par défaut du gestionnaire d'Asterisk est utilisé"
 
-#: ../core/functions.inc.php:5240
+#: ../core/functions.inc.php:5250
 #: ../core/functions.inc/drivers/Sip.class.php:327
 msgid "Default User"
 msgstr "Utilisateur par défaut"
@@ -3466,7 +3466,7 @@ msgstr ""
 msgid "Delete"
 msgstr "Supprimer"
 
-#: ../core/functions.inc.php:5184
+#: ../core/functions.inc.php:5194
 #, php-format
 msgid "Delete Device %s"
 msgstr "Suppression Périphérique %s"
@@ -3521,7 +3521,7 @@ msgstr ""
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:237
 #: ../core/Core.class.php:3649 ../core/Core.class.php:3650
 #: ../core/Core.class.php:3672 ../core/Core.class.php:3673
-#: ../core/functions.inc.php:5238 ../core/page.devices.php:66
+#: ../core/functions.inc.php:5248 ../core/page.devices.php:66
 #: ../core/page.devices.php:87 ../core/views/dahdichandids/changrid.php:37
 #: ../core/views/dahdichandids/didForm.php:59
 #: ../core/views/did/advanced_form.php:88 ../core/views/did/basic_form.php:20
@@ -3661,7 +3661,7 @@ msgstr ""
 # msgstr ""
 # "La section demand&eacute;e n'existe pas ou vous n'y avez pas acc&egrave;s."
 # #       FIN config
-#: ../core/Core.class.php:4086 ../core/functions.inc.php:5181
+#: ../core/Core.class.php:4086 ../core/functions.inc.php:5191
 #: ../core/page.devices.php:65 ../core/page.devices.php:86
 #: ../core/views/rnav.php:81
 msgid "Device"
@@ -3680,11 +3680,11 @@ msgstr ""
 msgid "Device Extension was blank or there were no settings defined"
 msgstr ""
 
-#: ../core/functions.inc.php:5236
+#: ../core/functions.inc.php:5246
 msgid "Device ID"
 msgstr "Identité Périphérique"
 
-#: ../core/functions.inc.php:5251
+#: ../core/functions.inc.php:5261
 #: ../core/functions.inc/drivers/Sip.class.php:270
 msgid "Device Options"
 msgstr "Options du dispositif"
@@ -3701,7 +3701,7 @@ msgstr ""
 msgid "Device Technology"
 msgstr "Technologie du dispositif"
 
-#: ../core/functions.inc.php:5239 ../core/page.devices.php:67
+#: ../core/functions.inc.php:5249 ../core/page.devices.php:67
 #: ../core/page.devices.php:88
 msgid "Device Type"
 msgstr "Type de dispositif"
@@ -3723,7 +3723,7 @@ msgid "Devices"
 msgstr "Dispositifs"
 
 #: ../core/Api/Gql/Devices.php:214 ../core/Api/Gql/Devices.php:335
-#: ../core/functions.inc.php:5239
+#: ../core/functions.inc.php:5249
 msgid ""
 "Devices can be fixed or adhoc. Fixed devices are always associated to the "
 "same extension/user. Adhoc devices can be logged into and logged out of by "
@@ -3743,19 +3743,19 @@ msgstr "Composer"
 msgid "Dial Number Manipulation Rules"
 msgstr ""
 
-#: ../core/views/routing/form.php:252
+#: ../core/views/routing/form.php:253
 msgid "Dial Patterns"
 msgstr ""
 
-#: ../core/views/routing/form.php:42
+#: ../core/views/routing/form.php:43
 msgid "Dial Patterns that will use this Route"
 msgstr ""
 
-#: ../core/views/routing/form.php:528
+#: ../core/views/routing/form.php:529
 msgid "Dial pattern matched"
 msgstr ""
 
-#: ../core/views/routing/form.php:450 ../core/views/routing/form.php:694
+#: ../core/views/routing/form.php:451 ../core/views/routing/form.php:695
 #: ../core/views/trunks/trunk_footer.php:36
 #: ../core/views/trunks/trunk_header.php:98
 msgid "Dial patterns wizards"
@@ -3772,7 +3772,7 @@ msgstr ""
 msgid "Dialplan and Operational"
 msgstr ""
 
-#: ../core/views/routing/form.php:64
+#: ../core/views/routing/form.php:65
 msgid ""
 "Digits to prepend to a successful match. If the dialed number matches the "
 "patterns specified by the subsequent columns, then this will be prepended "
@@ -3809,8 +3809,8 @@ msgid "Directory Layout"
 msgstr "Structure de répertoire"
 
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:446
-#: ../core/functions.inc.php:4741 ../core/functions.inc.php:4747
-#: ../core/functions.inc.php:4750 ../core/functions.inc.php:4754
+#: ../core/functions.inc.php:4751 ../core/functions.inc.php:4757
+#: ../core/functions.inc.php:4760 ../core/functions.inc.php:4764
 msgid "Disable"
 msgstr "Désactivation"
 
@@ -3958,7 +3958,7 @@ msgstr ""
 msgid "Display Monitor Trunk Failures Option"
 msgstr ""
 
-#: ../core/functions.inc.php:4914 ../core/views/quickCreate.php:85
+#: ../core/functions.inc.php:4924 ../core/views/quickCreate.php:85
 msgid "Display Name"
 msgstr "Nom affiché"
 
@@ -4016,7 +4016,7 @@ msgstr ""
 "Le nom de domaine à utiliser dans l'entête 'From' pour les requêtes faites à "
 "cette jonction"
 
-#: ../core/functions.inc.php:4732
+#: ../core/functions.inc.php:4742
 msgid "Don't Care"
 msgstr "Peu importe"
 
@@ -4107,7 +4107,7 @@ msgstr "Télécharger %s, laissé désactivé"
 msgid "Download (From Web)"
 msgstr "Télécharger (du Web)"
 
-#: ../core/views/routing/form.php:711 ../core/views/trunks/trunk_footer.php:53
+#: ../core/views/routing/form.php:712 ../core/views/trunks/trunk_footer.php:53
 msgid "Download Local Patterns"
 msgstr ""
 
@@ -4145,7 +4145,7 @@ msgstr ""
 msgid "Download completed in %s seconds"
 msgstr ""
 
-#: ../core/views/routing/form.php:700 ../core/views/trunks/trunk_footer.php:42
+#: ../core/views/routing/form.php:701 ../core/views/trunks/trunk_footer.php:42
 msgid "Download local prefixes"
 msgstr "Télécharger les préfixes locaux"
 
@@ -4243,11 +4243,11 @@ msgid ""
 "ERROR: could not insert previous values for rpt.conf, they may already exist"
 msgstr ""
 
-#: ../core/views/routing/form.php:737
+#: ../core/views/routing/form.php:738
 msgid "EU Emergency"
 msgstr ""
 
-#: ../core/views/routing/form.php:735
+#: ../core/views/routing/form.php:736
 msgid "EU Information"
 msgstr ""
 
@@ -4282,17 +4282,17 @@ msgstr "Éditer %s %s (%s)"
 msgid "Edit Administrator"
 msgstr "Éditer l'administrateur"
 
-#: ../core/functions.inc.php:5190
+#: ../core/functions.inc.php:5200
 #, php-format
 msgid "Edit Default User: %s"
 msgstr "Éditer l'utilisateur par défaut : %s"
 
-#: ../core/functions.inc.php:4870 ../core/functions.inc.php:5244
-#: ../core/functions.inc.php:5263
+#: ../core/functions.inc.php:4880 ../core/functions.inc.php:5254
+#: ../core/functions.inc.php:5273
 msgid "Edit Extension"
 msgstr "Éditer le poste"
 
-#: ../core/functions.inc.php:5190
+#: ../core/functions.inc.php:5200
 #, php-format
 msgid "Edit Fixed User: %s"
 msgstr "Éditer l'utilisateur : %s"
@@ -4301,12 +4301,12 @@ msgstr "Éditer l'utilisateur : %s"
 msgid "Edit Route"
 msgstr "Éditer la route"
 
-#: ../core/functions.inc.php:4872 ../core/functions.inc.php:5232
-#: ../core/functions.inc.php:5265
+#: ../core/functions.inc.php:4882 ../core/functions.inc.php:5242
+#: ../core/functions.inc.php:5275
 msgid "Edit User"
 msgstr "Éditer l'utilisateur"
 
-#: ../core/functions.inc.php:4938
+#: ../core/functions.inc.php:4948
 msgid "Edit:"
 msgstr "Éditer :"
 
@@ -4326,11 +4326,11 @@ msgid "Email Address:"
 msgstr ""
 
 #: amp_conf/htdocs/admin/views/email_template_form.php:18
-#: ../core/views/routing/form.php:644
+#: ../core/views/routing/form.php:645
 msgid "Email Body"
 msgstr ""
 
-#: ../core/views/routing/form.php:573
+#: ../core/views/routing/form.php:574
 msgid "Email From"
 msgstr ""
 
@@ -4340,11 +4340,11 @@ msgid "Email Only"
 msgstr ""
 
 #: amp_conf/htdocs/admin/views/email_template_form.php:12
-#: ../core/views/routing/form.php:597
+#: ../core/views/routing/form.php:598
 msgid "Email Subject"
 msgstr ""
 
-#: ../core/views/routing/form.php:549
+#: ../core/views/routing/form.php:550
 msgid "Email To"
 msgstr ""
 
@@ -4365,11 +4365,11 @@ msgstr ""
 msgid "Email addresses error"
 msgstr "Erreur d'adresses de courriel"
 
-#: ../core/views/routing/form.php:373
+#: ../core/views/routing/form.php:374
 msgid "Emergency"
 msgstr "Urgence"
 
-#: ../core/functions.inc.php:5241 ../core/functions.inc.php:5245
+#: ../core/functions.inc.php:5251 ../core/functions.inc.php:5255
 msgid "Emergency CID"
 msgstr "ID appelant d'urgence"
 
@@ -4389,8 +4389,8 @@ msgstr "Une valeur vide n'est pas permise pour ce champ"
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:431
 #: amp_conf/htdocs/admin/libraries/Console/Moduleadmin.class.php:435
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:358
-#: ../core/functions.inc.php:4742 ../core/functions.inc.php:4746
-#: ../core/functions.inc.php:4751
+#: ../core/functions.inc.php:4752 ../core/functions.inc.php:4756
+#: ../core/functions.inc.php:4761
 msgid "Enable"
 msgstr "Activer"
 
@@ -4487,7 +4487,7 @@ msgstr ""
 msgid "Enable module[s], accepts argument module[s]"
 msgstr ""
 
-#: ../core/Api/Gql/Users.php:245 ../core/functions.inc.php:5035
+#: ../core/Api/Gql/Users.php:245 ../core/functions.inc.php:5045
 msgid ""
 "Enable or disable the ability to do on demand (one-touch) recording. The "
 "overall calling policy rules still apply and if calls are already being "
@@ -4580,7 +4580,7 @@ msgstr ""
 msgid "Enabling Missing Dependency of: %s %s"
 msgstr "Activation de la dépendance manquante de : %s %s"
 
-#: ../core/functions.inc.php:4989
+#: ../core/functions.inc.php:4999
 msgid ""
 "Enabling Pinless Dialing will allow this extension to bypass any pin codes "
 "set under routes password required on outbound calls."
@@ -4914,11 +4914,11 @@ msgstr ""
 msgid "Expiration time for registrations in seconds."
 msgstr ""
 
-#: ../core/views/routing/form.php:490
+#: ../core/views/routing/form.php:491
 msgid "Export Dialplans as CSV"
 msgstr ""
 
-#: ../core/views/routing/form.php:502
+#: ../core/views/routing/form.php:503
 #, php-format
 msgid ""
 "Export patterns as a CSV file with headers listed as: %s, %s, %s and %s in "
@@ -4952,7 +4952,7 @@ msgstr ""
 # ### Fin message DID
 #: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:276
 #: ../core/Core.class.php:3640 ../core/Core.class.php:3641
-#: ../core/Core.class.php:4074 ../core/functions.inc.php:4844
+#: ../core/Core.class.php:4074 ../core/functions.inc.php:4854
 #: ../core/page.did.php:93 ../core/page.extensions.php:39
 #: ../core/page.extensions.php:132 ../core/page.extensions.php:160
 #: ../core/views/rnav.php:23
@@ -4975,7 +4975,7 @@ msgstr ""
 msgid "Extension Numbering Duplicate Conflict Detected"
 msgstr ""
 
-#: ../core/functions.inc.php:4952
+#: ../core/functions.inc.php:4962
 msgid "Extension Options"
 msgstr "Options de poste"
 
@@ -5023,7 +5023,7 @@ msgstr "Le numéro de poste n'est pas numérique."
 msgid "Extension name is blank."
 msgstr ""
 
-#: ../core/functions.inc.php:4909
+#: ../core/functions.inc.php:4919
 msgid "Extension number conflict, please choose another."
 msgstr "Il y a conflit de numéro de poste. Veuillez en choisir un autre."
 
@@ -5165,7 +5165,7 @@ msgstr ""
 msgid "Failed to load installed modules list "
 msgstr ""
 
-#: ../core/functions.inc.php:4701
+#: ../core/functions.inc.php:4711
 #, php-format
 msgid ""
 "Failed to open %s for writing, aborting attempt to write the country "
@@ -5242,7 +5242,7 @@ msgstr ""
 msgid "Failed to write file to disk"
 msgstr ""
 
-#: ../core/functions.inc.php:4702
+#: ../core/functions.inc.php:4712
 msgid "Failed to write indications.conf"
 msgstr "Echec d'écriture du fichier indications.conf"
 
@@ -5341,11 +5341,11 @@ msgstr ""
 msgid "Finished cleaning up cache"
 msgstr ""
 
-#: ../core/functions.inc.php:5132
+#: ../core/functions.inc.php:5142
 msgid "Fixed"
 msgstr "Fixe"
 
-#: ../core/functions.inc.php:5240
+#: ../core/functions.inc.php:5250
 msgid ""
 "Fixed devices will always mapped to this user.  Adhoc devices will be mapped "
 "to this user by default.<br><br>If selecting 'New User', a new User "
@@ -5412,7 +5412,7 @@ msgstr ""
 msgid "Forbidden Retry Interval"
 msgstr ""
 
-#: ../core/functions.inc.php:4730
+#: ../core/functions.inc.php:4740
 msgid "Force"
 msgstr "Forcer"
 
@@ -5788,7 +5788,7 @@ msgstr ""
 msgid "General Settings"
 msgstr "Paramètres généraux"
 
-#: ../core/views/routing/form.php:701 ../core/views/trunks/trunk_footer.php:43
+#: ../core/views/routing/form.php:702 ../core/views/trunks/trunk_footer.php:43
 msgid "Generate Buttons"
 msgstr "Générer les boutons"
 
@@ -5796,7 +5796,7 @@ msgstr "Générer les boutons"
 msgid "Generate Diversion Headers"
 msgstr ""
 
-#: ../core/views/routing/form.php:743 ../core/views/trunks/trunk_footer.php:79
+#: ../core/views/routing/form.php:744 ../core/views/trunks/trunk_footer.php:79
 msgid "Generate Routes"
 msgstr "Générer les routes"
 
@@ -5829,7 +5829,7 @@ msgstr "Pilote DAHDi générique"
 msgid "Generic IAX2 Driver"
 msgstr "Pilote IAX2 générique"
 
-#: ../core/views/routing/form.php:702 ../core/views/trunks/trunk_footer.php:44
+#: ../core/views/routing/form.php:703 ../core/views/trunks/trunk_footer.php:44
 msgid "Generic Patterns"
 msgstr ""
 
@@ -5882,7 +5882,7 @@ msgid ""
 "create Extension in the system"
 msgstr ""
 
-#: ../core/functions.inc.php:5236
+#: ../core/functions.inc.php:5246
 msgid ""
 "Give your device a unique integer ID.  The device will use this ID to "
 "authenticate to the system."
@@ -5978,7 +5978,7 @@ msgstr "Endroit du certificat TLS HTTPS"
 msgid "HTTPS TLS Private Key Location"
 msgstr "Endroit de la clé privé TLS HTTPS"
 
-#: ../core/functions.inc.php:858 ../core/functions.inc.php:4229
+#: ../core/functions.inc.php:858 ../core/functions.inc.php:4240
 msgid "Hangup"
 msgstr "Décroché"
 
@@ -6009,7 +6009,7 @@ msgid ""
 "option will work only if the 'CID Options' set as 'Force Trunk CID'."
 msgstr ""
 
-#: ../core/functions.inc.php:5242
+#: ../core/functions.inc.php:5252
 msgid "Hint Override"
 msgstr ""
 
@@ -6161,7 +6161,7 @@ msgstr ""
 msgid "Idle"
 msgstr ""
 
-#: ../core/views/routing/form.php:67
+#: ../core/views/routing/form.php:68
 msgid ""
 "If CallerID is supplied, the dialed number will only match the prefix + "
 "match pattern if the CallerID being transmitted matches this. When "
@@ -6184,7 +6184,7 @@ msgid ""
 "VQA' at the Asterisk CLI will show the different settings."
 msgstr ""
 
-#: ../core/views/routing/form.php:332
+#: ../core/views/routing/form.php:333
 msgid ""
 "If checked the extension's Outbound CID will be ignored in favor of this "
 "CID. The extension's Emergency CID will still be used if the route is an "
@@ -6257,7 +6257,7 @@ msgid ""
 "voicemail configured will have the "
 msgstr ""
 
-#: ../core/views/routing/form.php:537
+#: ../core/views/routing/form.php:538
 msgid ""
 "If the option 'Call successful' is selected, an email notification will be "
 "sent on post answer. Selecting 'Dial pattern matched' will send notification "
@@ -6339,7 +6339,7 @@ msgid ""
 "tampering, please see the link below for more information:"
 msgstr ""
 
-#: ../core/functions.inc.php:4917
+#: ../core/functions.inc.php:4927
 msgid ""
 "If you want to support direct sip dialing of users internally or through "
 "anonymous sip calls, you can supply a friendly name that can be used in "
@@ -6418,7 +6418,7 @@ msgstr ""
 msgid "Import settings from file"
 msgstr ""
 
-#: ../core/views/routing/form.php:253
+#: ../core/views/routing/form.php:254
 msgid "Import/Export Patterns"
 msgstr ""
 
@@ -6481,11 +6481,11 @@ msgstr ""
 msgid "Inbound"
 msgstr ""
 
-#: ../core/functions.inc.php:5031
+#: ../core/functions.inc.php:5041
 msgid "Inbound External Calls"
 msgstr ""
 
-#: ../core/functions.inc.php:5033
+#: ../core/functions.inc.php:5043
 msgid "Inbound Internal Calls"
 msgstr ""
 
@@ -6521,7 +6521,7 @@ msgstr ""
 msgid "Inbound Route:"
 msgstr ""
 
-#: ../core/functions.inc.php:4223
+#: ../core/functions.inc.php:4234
 #, php-format
 msgid "Inbound Route: %s (%s)"
 msgstr "Route Entrante: %s (%s)"
@@ -6720,7 +6720,7 @@ msgstr ""
 msgid "Interval at which to qualify."
 msgstr ""
 
-#: ../core/views/routing/form.php:375
+#: ../core/views/routing/form.php:376
 msgid "Intra-Company"
 msgstr ""
 
@@ -6877,7 +6877,7 @@ msgstr ""
 msgid "Killing asterisk forcefully."
 msgstr ""
 
-#: ../core/views/routing/form.php:682 ../core/views/trunks/trunk_footer.php:24
+#: ../core/views/routing/form.php:683 ../core/views/trunks/trunk_footer.php:24
 msgid "LOADING ROUTES"
 msgstr ""
 
@@ -7041,7 +7041,7 @@ msgstr ""
 msgid "Logout"
 msgstr "Déconnexion"
 
-#: ../core/views/routing/form.php:731 ../core/views/trunks/trunk_footer.php:73
+#: ../core/views/routing/form.php:732 ../core/views/trunks/trunk_footer.php:73
 msgid "Long Distance"
 msgstr ""
 
@@ -7171,7 +7171,7 @@ msgstr ""
 msgid "Maximum number of allowed video streams for the endpoint"
 msgstr ""
 
-#: ../core/functions.inc.php:4983
+#: ../core/functions.inc.php:4993
 msgid ""
 "Maximum number of outbound simultaneous calls that an extension can make. "
 "This is also very useful as a Security Protection against a system that has "
@@ -7785,7 +7785,7 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
-#: ../core/views/routing/form.php:279
+#: ../core/views/routing/form.php:280
 msgid ""
 "Name of this route. Should be used to describe what type of calls this route "
 "matches (for example, 'local' or 'longdistance')."
@@ -7807,7 +7807,7 @@ msgid "Needs Upgrade:"
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Builtin/SystemUpdates.php:676
-#: ../core/functions.inc.php:4734
+#: ../core/functions.inc.php:4744
 msgid "Never"
 msgstr "Jamais"
 
@@ -7846,7 +7846,7 @@ msgstr ""
 msgid "Nightly"
 msgstr ""
 
-#: ../core/functions.inc.php:4733
+#: ../core/functions.inc.php:4743
 #: ../core/functions.inc/drivers/Dahdi.class.php:109
 #: ../core/functions.inc/drivers/Dahdi.class.php:120
 #: ../core/functions.inc/drivers/Dahdi.class.php:129
@@ -7879,7 +7879,7 @@ msgstr ""
 #: ../core/views/did/advanced_form.php:381
 #: ../core/views/did/advanced_form.php:435 ../core/views/did/basic_form.php:175
 #: ../core/views/did/basic_form.php:202 ../core/views/did/basic_form.php:253
-#: ../core/views/routing/form.php:323 ../core/views/trunks/pjsip.php:295
+#: ../core/views/routing/form.php:324 ../core/views/trunks/pjsip.php:295
 #: ../core/views/trunks/pjsip.php:322 ../core/views/trunks/pjsip.php:350
 #: ../core/views/trunks/pjsip.php:377 ../core/views/trunks/pjsip.php:589
 #: ../core/views/trunks/pjsip.php:837 ../core/views/trunks/pjsip.php:864
@@ -7904,7 +7904,7 @@ msgstr ""
 msgid "No Action"
 msgstr "Pas d'action"
 
-#: ../core/functions.inc.php:5053
+#: ../core/functions.inc.php:5063
 msgid "No Answer"
 msgstr ""
 
@@ -7926,7 +7926,7 @@ msgstr ""
 msgid "No Description Provided"
 msgstr ""
 
-#: ../core/functions.inc.php:4768
+#: ../core/functions.inc.php:4778
 msgid "No Limit"
 msgstr ""
 
@@ -7938,7 +7938,7 @@ msgstr "Pas de musique"
 msgid "No RPMs need to be updated"
 msgstr ""
 
-#: ../core/Core.class.php:4816
+#: ../core/Core.class.php:4818
 msgid "No SIP trunks found."
 msgstr ""
 
@@ -8035,7 +8035,7 @@ msgid "NodeJS version is: %s requirement is %s or higher"
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/BMO/View.class.php:499
-#: ../core/functions.inc.php:4760
+#: ../core/functions.inc.php:4770
 #: ../core/functions.inc/drivers/PJSip.class.php:336
 #: ../core/views/did/advanced_form.php:216 ../core/views/did/basic_form.php:120
 #: ../core/views/trunks/pjsip.php:109 ../core/views/trunks/pjsip.php:128
@@ -8047,7 +8047,7 @@ msgstr "Aucun"
 msgid "None (virtual exten)"
 msgstr "Aucun (extension virtuelle)"
 
-#: ../core/views/routing/form.php:427
+#: ../core/views/routing/form.php:428
 msgid "Normal Congestion"
 msgstr ""
 
@@ -8114,7 +8114,7 @@ msgstr "Non installé (disponible localement)"
 msgid "Not Installed (Locally available: %s)"
 msgstr "Non installé (disponible localement : %s)"
 
-#: ../core/functions.inc.php:5067
+#: ../core/functions.inc.php:5077
 msgid "Not Reachable"
 msgstr "Non joignable"
 
@@ -8164,11 +8164,11 @@ msgstr ""
 msgid "Notification from %s"
 msgstr ""
 
-#: ../core/views/routing/form.php:520
+#: ../core/views/routing/form.php:521
 msgid "Notification when"
 msgstr ""
 
-#: ../core/views/routing/form.php:254
+#: ../core/views/routing/form.php:255
 msgid "Notifications"
 msgstr ""
 
@@ -8199,7 +8199,7 @@ msgstr ""
 msgid "Number of extensions you want to create."
 msgstr ""
 
-#: ../core/functions.inc.php:4971
+#: ../core/functions.inc.php:4981
 msgid ""
 "Number of seconds to ring during a Call Forward, Call Forward Busy or Call "
 "Forward Unavailable call prior to continuing to voicemail or specified "
@@ -8209,7 +8209,7 @@ msgid ""
 "forced into Always mode"
 msgstr ""
 
-#: ../core/functions.inc.php:4961
+#: ../core/functions.inc.php:4971
 msgid ""
 "Number of seconds to ring prior to going to voicemail. Default will use the "
 "value set in Advanced Settings. If no voicemail is configured this will be "
@@ -8245,7 +8245,7 @@ msgstr ""
 msgid "Old Extension. Used to change the extension "
 msgstr ""
 
-#: ../core/functions.inc.php:5035
+#: ../core/functions.inc.php:5045
 msgid "On Demand Recording"
 msgstr "Enregistrement sur demande"
 
@@ -8313,7 +8313,7 @@ msgstr ""
 msgid "Only run pre-stop hooks"
 msgstr ""
 
-#: ../core/functions.inc.php:5242
+#: ../core/functions.inc.php:5252
 msgid ""
 "Only set this if you wish to override the hint referenced in ext-local. This "
 "is useful in situations where the hint doesnt match the dial string. This "
@@ -8333,7 +8333,7 @@ msgstr ""
 msgid "Optional Additional CSS Stylesheet"
 msgstr ""
 
-#: ../core/Api/Gql/Users.php:185 ../core/functions.inc.php:5063
+#: ../core/Api/Gql/Users.php:185 ../core/functions.inc.php:5073
 msgid "Optional CID Prefix to add before sending to this busy destination."
 msgstr ""
 
@@ -8341,25 +8341,25 @@ msgstr ""
 msgid "Optional CID Prefix to add before sending to this no answer destination"
 msgstr ""
 
-#: ../core/functions.inc.php:5054
+#: ../core/functions.inc.php:5064
 msgid ""
 "Optional CID Prefix to add before sending to this no answer destination."
 msgstr ""
 
-#: ../core/Api/Gql/Users.php:192 ../core/functions.inc.php:5068
+#: ../core/Api/Gql/Users.php:192 ../core/functions.inc.php:5078
 msgid ""
 "Optional CID Prefix to add before sending to this not reachable destination."
 msgstr ""
 
-#: ../core/views/routing/form.php:423 ../core/views/routing/form.php:435
+#: ../core/views/routing/form.php:424 ../core/views/routing/form.php:436
 msgid "Optional Destination on Congestion"
 msgstr ""
 
-#: ../core/functions.inc.php:5038
+#: ../core/functions.inc.php:5048
 msgid "Optional Destinations"
 msgstr "Destinations optionnelles"
 
-#: ../core/views/routing/form.php:303
+#: ../core/views/routing/form.php:304
 msgid ""
 "Optional Route CID to be used for this route <br><br>Format: <b>&lt;"
 "#######&gt;</b>. You can also use the format: \"hidden\" <b>&lt;#######&gt;</"
@@ -8384,20 +8384,20 @@ msgid ""
 "then the busy destination will be used"
 msgstr ""
 
-#: ../core/functions.inc.php:5048
+#: ../core/functions.inc.php:5058
 msgid ""
 "Optional destination call is routed to when the call is not answered on an "
 "otherwise idle phone. If the phone is in use and the call is simply ignored, "
 "then the busy destination will be used."
 msgstr ""
 
-#: ../core/functions.inc.php:5050
+#: ../core/functions.inc.php:5060
 msgid "Optional destination call is routed to when the call is not answered."
 msgstr ""
 "Destination optionnelle vers laquelle l'appel est acheminé s'il n'est pas "
 "répondu."
 
-#: ../core/functions.inc.php:5059
+#: ../core/functions.inc.php:5069
 msgid ""
 "Optional destination the call is routed to when the phone is busy or the "
 "call is rejected by the user."
@@ -8405,7 +8405,7 @@ msgstr ""
 "Destination optionnelle vers laquelle l'appel est acheminé lorsque la ligne "
 "est occupée ou que l'appel est refusé par l'utilisateur."
 
-#: ../core/Api/Gql/Users.php:206 ../core/functions.inc.php:5057
+#: ../core/Api/Gql/Users.php:206 ../core/functions.inc.php:5067
 msgid ""
 "Optional destination the call is routed to when the phone is busy or the "
 "call is rejected by the user. This destination is also used on an unanswered "
@@ -8417,7 +8417,7 @@ msgstr ""
 "est aussi utilisée pour les appels non répondus si la ligne est occupée et "
 "que l'utilisateur choisit de ne pas répondre au deuxième appel."
 
-#: ../core/Api/Gql/Users.php:213 ../core/functions.inc.php:5065
+#: ../core/Api/Gql/Users.php:213 ../core/functions.inc.php:5075
 msgid ""
 "Optional destination the call is routed to when the phone is offline, such "
 "as a softphone currently off or a phone unplugged."
@@ -8433,7 +8433,7 @@ msgid ""
 "through the manager after pressing Apply Configuration Changes in the GUI."
 msgstr ""
 
-#: ../core/views/routing/form.php:356
+#: ../core/views/routing/form.php:357
 msgid ""
 "Optional: A route can prompt users for a password before allowing calls to "
 "progress.  This is useful for restricting calls to international "
@@ -8442,14 +8442,14 @@ msgid ""
 "not prompt for password."
 msgstr ""
 
-#: ../core/views/routing/form.php:383
+#: ../core/views/routing/form.php:384
 msgid ""
 "Optional: Selecting Emergency will enforce the use of a device's Emergency "
 "CID setting (if set).  Select this option if this route is used for "
 "emergency dialing (ie: 911)."
 msgstr ""
 
-#: ../core/views/routing/form.php:383
+#: ../core/views/routing/form.php:384
 msgid ""
 "Optional: Selecting Intra-Company will treat this route as an intra-company "
 "connection, preserving the internal CallerID information instead of the "
@@ -8499,7 +8499,7 @@ msgstr "En sortie"
 msgid "Outbound Auth"
 msgstr ""
 
-#: ../core/functions.inc.php:4950 ../core/views/routing/grid.php:71
+#: ../core/functions.inc.php:4960 ../core/views/routing/grid.php:71
 msgid "Outbound CID"
 msgstr "CID Sortant"
 
@@ -8511,7 +8511,7 @@ msgstr "CID Sortant"
 msgid "Outbound CallerID"
 msgstr ""
 
-#: ../core/functions.inc.php:4983
+#: ../core/functions.inc.php:4993
 msgid "Outbound Concurrency Limit"
 msgstr ""
 
@@ -8519,11 +8519,11 @@ msgstr ""
 msgid "Outbound Dial Prefix"
 msgstr "Préfixe de Numérotation Externe"
 
-#: ../core/functions.inc.php:5032
+#: ../core/functions.inc.php:5042
 msgid "Outbound External Calls"
 msgstr "Appels externes en sortie"
 
-#: ../core/functions.inc.php:5034
+#: ../core/functions.inc.php:5044
 msgid "Outbound Internal Calls"
 msgstr "Appels internes en sortie"
 
@@ -8536,7 +8536,7 @@ msgstr ""
 msgid "Outbound Route:"
 msgstr ""
 
-#: ../core/functions.inc.php:4641
+#: ../core/functions.inc.php:4655
 #, php-format
 msgid "Outbound Route: %s"
 msgstr "Route en sortie : %s"
@@ -8565,7 +8565,7 @@ msgstr ""
 msgid "Output of the API"
 msgstr ""
 
-#: ../core/functions.inc.php:4743 ../core/functions.inc.php:4959
+#: ../core/functions.inc.php:4753 ../core/functions.inc.php:4969
 #: ../core/views/trunks/trunk_header.php:378
 msgid "Override"
 msgstr "Remplacer"
@@ -8574,7 +8574,7 @@ msgstr "Remplacer"
 msgid "Override Call Recording Location"
 msgstr ""
 
-#: ../core/views/routing/form.php:315
+#: ../core/views/routing/form.php:316
 msgid "Override Extension"
 msgstr "Remplacer le poste"
 
@@ -8595,7 +8595,7 @@ msgid ""
 "time"
 msgstr ""
 
-#: ../core/functions.inc.php:4962
+#: ../core/functions.inc.php:4972
 msgid ""
 "Override the ringer volume. Note: This is only valid for Sangoma phones at "
 "this time"
@@ -8626,7 +8626,7 @@ msgid ""
 "\t\t\t\t\t\t\t\t\tFormat: \"caller name\" <#######>"
 msgstr ""
 
-#: ../core/functions.inc.php:4950 ../core/views/quickCreate.php:109
+#: ../core/functions.inc.php:4960 ../core/views/quickCreate.php:109
 msgid ""
 "Overrides the CallerID when dialing out a trunk. Any setting here will "
 "override the common outbound CallerID set in the Trunks admin."
@@ -8806,7 +8806,7 @@ msgid ""
 "functionality (leave off trailing slash)."
 msgstr ""
 
-#: ../core/views/routing/form.php:46
+#: ../core/views/routing/form.php:47
 msgid "Pattern Help"
 msgstr ""
 
@@ -8873,19 +8873,19 @@ msgstr ""
 msgid "Pin Sets"
 msgstr ""
 
-#: ../core/functions.inc.php:4989
+#: ../core/functions.inc.php:4999
 msgid "Pinless Dialing"
 msgstr "Appel sans NIP"
 
-#: ../core/functions.inc.php:861 ../core/functions.inc.php:4232
+#: ../core/functions.inc.php:861 ../core/functions.inc.php:4243
 msgid "Play SIT Tone (Zapateller)"
 msgstr "Jouer son SIT (Zapateller)"
 
-#: ../core/functions.inc.php:864 ../core/functions.inc.php:4235
+#: ../core/functions.inc.php:864 ../core/functions.inc.php:4246
 msgid "Play no service message"
 msgstr ""
 
-#: ../core/functions.inc.php:863 ../core/functions.inc.php:4234
+#: ../core/functions.inc.php:863 ../core/functions.inc.php:4245
 msgid "Play ringtones to caller until they hangup"
 msgstr "Jouer sonnerie à l'appelant jusuq'à ce qu'il raccroche"
 
@@ -8905,7 +8905,7 @@ msgstr "Merci de confirmer les actions suivantes:"
 msgid "Please correct the following errors:"
 msgstr "Veuillez corriger les erreurs suivantes :"
 
-#: ../core/functions.inc.php:5255
+#: ../core/functions.inc.php:5265
 #: ../core/functions.inc/drivers/Iax2.class.php:111
 #: ../core/functions.inc/drivers/Sip.class.php:265
 msgid "Please enter a Secret for this device"
@@ -8915,7 +8915,7 @@ msgstr "Veuillez entrer un mot de passe (secret) pour ce dispositif"
 msgid "Please enter a System Indentifier"
 msgstr ""
 
-#: ../core/functions.inc.php:5222
+#: ../core/functions.inc.php:5232
 msgid "Please enter a device id."
 msgstr "Veuillez entrer un identifiant pour de dispositif."
 
@@ -8923,39 +8923,39 @@ msgstr "Veuillez entrer un identifiant pour de dispositif."
 msgid "Please enter a username"
 msgstr "Veuiilez entrer un nom d'usager"
 
-#: ../core/functions.inc.php:4857
+#: ../core/functions.inc.php:4867
 msgid "Please enter a valid CID Num Alias (must be a valid number)."
 msgstr ""
 "Veuillez entrer un alias d'ID appelant valide (seulement des chiffres)."
 
-#: ../core/functions.inc.php:4863
+#: ../core/functions.inc.php:4873
 msgid ""
 "Please enter a valid CallerID Number or leave it blank for your Assigned DID/"
 "CID pair"
 msgstr ""
 
-#: ../core/functions.inc.php:5223
+#: ../core/functions.inc.php:5233
 msgid "Please enter a valid Description for this device"
 msgstr "Veuillez entrer une description de dispositif valide"
 
-#: ../core/functions.inc.php:4859
+#: ../core/functions.inc.php:4869
 msgid "Please enter a valid Display Name"
 msgstr "Veuillez entrer un 'Nom affiché' valide"
 
-#: ../core/functions.inc.php:5224
+#: ../core/functions.inc.php:5234
 msgid "Please enter a valid Emergency CID"
 msgstr "Veuillez entrer un ID appelant d'urgence valide"
 
-#: ../core/functions.inc.php:4860
+#: ../core/functions.inc.php:4870
 msgid "Please enter a valid Outbound CID"
 msgstr "Veuillez entrer un ID appelant sortant valide"
 
 # ATTENTION: Les messages suivants sont des alertes: pas d'accent, pas de caracteres de control sont admis... le fichier script.js est traite plus haut
-#: ../core/functions.inc.php:4856 ../core/functions.inc.php:5225
+#: ../core/functions.inc.php:4866 ../core/functions.inc.php:5235
 msgid "Please enter a valid extension number."
 msgstr "Veuillez entrer un numéro de poste valide."
 
-#: ../core/functions.inc.php:4861
+#: ../core/functions.inc.php:4871
 msgid "Please enter a valid pause time in seconds, using digits only"
 msgstr ""
 "Veuillez entrer un temps de pause valide (en utilisant des chiffres "
@@ -8966,12 +8966,12 @@ msgstr ""
 msgid "Please enter only numeric values"
 msgstr ""
 
-#: ../core/functions.inc.php:5253
+#: ../core/functions.inc.php:5263
 #: ../core/functions.inc/drivers/Dahdi.class.php:100
 msgid "Please enter the channel for this device"
 msgstr "Veuillez entrer le canal pour ce dispositif"
 
-#: ../core/functions.inc.php:4858
+#: ../core/functions.inc.php:4868
 msgid "Please enter valid User Password using numbers only"
 msgstr ""
 "Veuillez entrer un mot de passe utilisateur valide utilisant des chiffres "
@@ -9084,7 +9084,7 @@ msgstr ""
 msgid "Precede browser title with the server name."
 msgstr ""
 
-#: ../core/views/routing/form.php:65
+#: ../core/views/routing/form.php:66
 msgid ""
 "Prefix to remove on a successful match. The dialed number is compared to "
 "this and the subsequent columns for a match. Upon a match, this prefix is "
@@ -9192,7 +9192,7 @@ msgstr "Editeur"
 msgid "Purge and clean system"
 msgstr ""
 
-#: ../core/functions.inc.php:862 ../core/functions.inc.php:4233
+#: ../core/functions.inc.php:862 ../core/functions.inc.php:4244
 msgid "Put caller on hold forever"
 msgstr "Mettre définitivement l'appelant sur occupation"
 
@@ -9324,11 +9324,11 @@ msgstr ""
 msgid "Receive"
 msgstr ""
 
-#: ../core/functions.inc.php:5036
+#: ../core/functions.inc.php:5046
 msgid "Record Priority Policy"
 msgstr ""
 
-#: ../core/functions.inc.php:5023
+#: ../core/functions.inc.php:5033
 msgid "Recording Options"
 msgstr "Option d'enregistrement"
 
@@ -9336,7 +9336,7 @@ msgstr "Option d'enregistrement"
 msgid "Recording of calls made to other extensions on the system"
 msgstr ""
 
-#: ../core/functions.inc.php:5034
+#: ../core/functions.inc.php:5044
 msgid "Recording of calls made to other extensions on the system."
 msgstr ""
 
@@ -9344,7 +9344,7 @@ msgstr ""
 msgid "Recording of calls received from other extensions on the system"
 msgstr ""
 
-#: ../core/functions.inc.php:5033
+#: ../core/functions.inc.php:5043
 msgid "Recording of calls received from other extensions on the system."
 msgstr ""
 
@@ -9352,7 +9352,7 @@ msgstr ""
 msgid "Recording of inbound calls from external sources"
 msgstr ""
 
-#: ../core/functions.inc.php:5031
+#: ../core/functions.inc.php:5041
 msgid "Recording of inbound calls from external sources."
 msgstr ""
 
@@ -9360,7 +9360,7 @@ msgstr ""
 msgid "Recording of outbound calls to external sources"
 msgstr ""
 
-#: ../core/functions.inc.php:5032
+#: ../core/functions.inc.php:5042
 msgid "Recording of outbound calls to external sources."
 msgstr ""
 
@@ -9666,7 +9666,7 @@ msgid "Rewrite Contact"
 msgstr ""
 
 #: ../core/Api/Gql/Extensions.php:458 ../core/Api/Gql/Extensions.php:524
-#: ../core/Api/Gql/Extensions.php:594 ../core/functions.inc.php:4961
+#: ../core/Api/Gql/Extensions.php:594 ../core/functions.inc.php:4971
 msgid "Ring Time"
 msgstr "Temps de sonnerie"
 
@@ -9674,7 +9674,7 @@ msgstr "Temps de sonnerie"
 msgid "Ring Tone"
 msgstr ""
 
-#: ../core/functions.inc.php:4962 ../core/views/did/advanced_form.php:211
+#: ../core/functions.inc.php:4972 ../core/views/did/advanced_form.php:211
 #: ../core/views/did/basic_form.php:115
 msgid "Ringer Volume Override"
 msgstr ""
@@ -9698,31 +9698,31 @@ msgstr "Route"
 msgid "Route - (%s)"
 msgstr ""
 
-#: ../core/views/routing/form.php:291
+#: ../core/views/routing/form.php:292
 msgid "Route CID"
 msgstr "Route CID"
 
-#: ../core/views/routing/form.php:267
+#: ../core/views/routing/form.php:268
 msgid "Route Name"
 msgstr "Nom de la Route"
 
-#: ../core/views/routing/form.php:344
+#: ../core/views/routing/form.php:345
 msgid "Route Password"
 msgstr "Mot de Passe de la Route"
 
-#: ../core/views/routing/form.php:251
+#: ../core/views/routing/form.php:252
 msgid "Route Settings"
 msgstr ""
 
-#: ../core/views/routing/form.php:368
+#: ../core/views/routing/form.php:369
 msgid "Route Type"
 msgstr ""
 
-#: ../core/views/routing/form.php:51 ../core/views/trunks/trunk_header.php:86
+#: ../core/views/routing/form.php:52 ../core/views/trunks/trunk_header.php:86
 msgid "Rules:"
 msgstr "Règles:"
 
-#: ../core/Console/Convert2pjsip.class.php:54 ../core/Core.class.php:4814
+#: ../core/Console/Convert2pjsip.class.php:54 ../core/Core.class.php:4816
 msgid "Run 'fwconsole reload' to reload config"
 msgstr ""
 
@@ -9783,7 +9783,7 @@ msgstr ""
 msgid "SIP (%s)"
 msgstr ""
 
-#: ../core/functions.inc.php:4917
+#: ../core/functions.inc.php:4927
 msgid "SIP Alias"
 msgstr "Alias SIP"
 
@@ -9905,13 +9905,13 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: ../core/views/routing/form.php:656
+#: ../core/views/routing/form.php:657
 msgid ""
 "Saving with a blank value will restore the default.\n"
 "\t\t\t\t\t\t\t<br>See Email Subject Help message for available variables."
 msgstr ""
 
-#: ../core/views/routing/form.php:609
+#: ../core/views/routing/form.php:610
 msgid ""
 "Saving with a blank value will restore the default.\n"
 "\t\t\t\t\t\t<br />Available Variables for Email Subject and Body:\n"
@@ -9946,11 +9946,11 @@ msgstr ""
 msgid "Scheduler and Alerts"
 msgstr ""
 
-#: ../core/functions.inc.php:4756
+#: ../core/functions.inc.php:4766
 msgid "Screen Caller: Memory"
 msgstr "Screen : avec mémorisation"
 
-#: ../core/functions.inc.php:4755
+#: ../core/functions.inc.php:4765
 msgid "Screen Caller: No Memory"
 msgstr "Screen : sans mémorisation"
 
@@ -10181,7 +10181,7 @@ msgstr ""
 msgid "Set the Repos. -R Commercial -R Contributed"
 msgstr ""
 
-#: ../core/functions.inc.php:4985
+#: ../core/functions.inc.php:4995
 msgid "Set the initial/current Call Waiting state for this user's extension"
 msgstr "Fixe l'état initial/courant de l'attente pour cette extension."
 
@@ -11045,7 +11045,7 @@ msgid ""
 "work on Asterisk 11 or lower."
 msgstr ""
 
-#: ../core/functions.inc.php:4916
+#: ../core/functions.inc.php:4926
 msgid ""
 "The CID Number to use for internal calls, if different from the extension "
 "number. This is used to masquerade as a different user. A common example is "
@@ -11073,14 +11073,14 @@ msgid ""
 msgstr ""
 
 #: ../core/Api/Gql/Extensions.php:479 ../core/Api/Gql/Extensions.php:545
-#: ../core/functions.inc.php:4914 ../core/views/quickCreate.php:93
+#: ../core/functions.inc.php:4924 ../core/views/quickCreate.php:93
 msgid ""
 "The CallerID name for calls from this user will be set to this name. Only "
 "enter the name, NOT the number."
 msgstr ""
 
 #: ../core/Api/Gql/Devices.php:234 ../core/Api/Gql/Devices.php:343
-#: ../core/functions.inc.php:5238
+#: ../core/functions.inc.php:5248
 msgid ""
 "The CallerID name for this device will be set to this description until it "
 "is logged into."
@@ -11224,7 +11224,7 @@ msgstr ""
 msgid "The Transport to use for connection"
 msgstr "Le transport à utiliser pour cette connexion"
 
-#: ../core/views/routing/form.php:411
+#: ../core/views/routing/form.php:412
 msgid ""
 "The Trunk Sequence controls the order of trunks that will be used when the "
 "above Dial Patterns are matched. <br><br>For Dial Patterns that match long "
@@ -11339,14 +11339,14 @@ msgid ""
 "the maintainer correct it"
 msgstr ""
 
-#: ../core/views/routing/form.php:66
+#: ../core/views/routing/form.php:67
 msgid ""
 "The dialed number will be compared against the  prefix + this match pattern. "
 "Upon a match, the match pattern portion of the dialed number will be sent to "
 "the trunks"
 msgstr ""
 
-#: ../core/views/routing/form.php:585
+#: ../core/views/routing/form.php:586
 msgid ""
 "The email address you want the notification emails to appear  to come from.  "
 "Keep in mind this may need to be a real email box, and  the address of this "
@@ -11354,7 +11354,7 @@ msgid ""
 "emails."
 msgstr ""
 
-#: ../core/views/routing/form.php:561
+#: ../core/views/routing/form.php:562
 msgid ""
 "The email address you want the notifications sent to.  Leave this blank to "
 "disable email notifications."
@@ -11368,7 +11368,7 @@ msgstr ""
 msgid "The existing driver not support this tech(`"
 msgstr ""
 
-#: ../core/functions.inc.php:4878 ../core/views/quickCreate.php:61
+#: ../core/functions.inc.php:4888 ../core/views/quickCreate.php:61
 msgid "The extension number to dial to reach this user."
 msgstr "Le numéro d'extension à composer pour cet utilisateur"
 
@@ -11892,7 +11892,7 @@ msgstr ""
 msgid "There were no settings to update"
 msgstr "Il n'y a pas eu de paramètres à mettre à jour"
 
-#: ../core/views/routing/form.php:698 ../core/views/trunks/trunk_footer.php:40
+#: ../core/views/routing/form.php:699 ../core/views/trunks/trunk_footer.php:40
 msgid ""
 "These options provide a quick way to add outbound dialing rules. Follow the "
 "prompts for each."
@@ -11914,7 +11914,7 @@ msgid ""
 "are optional."
 msgstr ""
 
-#: ../core/functions.inc.php:5241 ../core/functions.inc.php:5245
+#: ../core/functions.inc.php:5251 ../core/functions.inc.php:5255
 msgid ""
 "This CallerID will always be set when dialing out an Outbound Route flagged "
 "as Emergency.  The Emergency CID overrides all other CallerID settings."
@@ -12079,7 +12079,7 @@ msgid ""
 "located there relative to the ASTVARLIBDIR."
 msgstr ""
 
-#: ../core/views/routing/form.php:700 ../core/views/trunks/trunk_footer.php:42
+#: ../core/views/routing/form.php:701 ../core/views/trunks/trunk_footer.php:42
 msgid ""
 "This looks up your local number on www.localcallingguide.com (NA-only), and "
 "sets up so you can dial either 7, 10 or 11 digits (5551234, 6135551234, "
@@ -12371,11 +12371,11 @@ msgstr ""
 "Le \\'Nom du Trunk\\' et le \\'Contexte Utilisateur\\' ne peuvent pas avoir "
 "la même valeur."
 
-#: ../core/views/routing/form.php:399
+#: ../core/views/routing/form.php:400
 msgid "Trunk Sequence for Matched Routes"
 msgstr ""
 
-#: ../core/Core.class.php:4813
+#: ../core/Core.class.php:4815
 msgid "Trunk converted successfully!"
 msgstr ""
 
@@ -12447,19 +12447,19 @@ msgstr ""
 msgid "UNSIGNED MODULES DETECTED:"
 msgstr ""
 
-#: ../core/views/routing/form.php:727 ../core/views/trunks/trunk_footer.php:69
+#: ../core/views/routing/form.php:728 ../core/views/trunks/trunk_footer.php:69
 msgid "US Emergency"
 msgstr ""
 
-#: ../core/views/routing/form.php:725 ../core/views/trunks/trunk_footer.php:67
+#: ../core/views/routing/form.php:726 ../core/views/trunks/trunk_footer.php:67
 msgid "US Information"
 msgstr ""
 
-#: ../core/views/routing/form.php:729 ../core/views/trunks/trunk_footer.php:71
+#: ../core/views/routing/form.php:730 ../core/views/trunks/trunk_footer.php:71
 msgid "US International"
 msgstr ""
 
-#: ../core/views/routing/form.php:723 ../core/views/trunks/trunk_footer.php:65
+#: ../core/views/routing/form.php:724 ../core/views/trunks/trunk_footer.php:65
 msgid "US Toll Free Patterns"
 msgstr ""
 
@@ -12634,7 +12634,7 @@ msgstr ""
 msgid "Unauthorized user"
 msgstr ""
 
-#: ../core/functions.inc.php:5052 ../core/functions.inc.php:5066
+#: ../core/functions.inc.php:5062 ../core/functions.inc.php:5076
 msgid "Unavail Voicemail if Enabled"
 msgstr ""
 
@@ -12914,7 +12914,7 @@ msgstr ""
 msgid "Upload Local Module"
 msgstr ""
 
-#: ../core/views/routing/form.php:465
+#: ../core/views/routing/form.php:466
 msgid "Upload from CSV"
 msgstr ""
 
@@ -12926,7 +12926,7 @@ msgstr "Chargement d'un module"
 msgid "Upload modules"
 msgstr ""
 
-#: ../core/views/routing/form.php:480
+#: ../core/views/routing/form.php:481
 #, php-format
 msgid ""
 "Upload patterns from a CSV file replacing existing entries. If there are no "
@@ -12984,7 +12984,7 @@ msgstr ""
 msgid "Use bad-number Context"
 msgstr ""
 
-#: ../core/views/routing/form.php:511
+#: ../core/views/routing/form.php:512
 msgid ""
 "Use caution when enabling Notifications for routes with high traffic to "
 "avoid excessive calls, and emails."
@@ -13048,7 +13048,7 @@ msgstr ""
 "Utilisé quand la console PHP (https://github.com/barbushin/php-console) est "
 "activée pour le débogage d'erreur"
 
-#: ../core/Core.class.php:4098 ../core/functions.inc.php:4846
+#: ../core/Core.class.php:4098 ../core/functions.inc.php:4856
 #: ../core/page.devices.php:68 ../core/page.devices.php:89
 #: ../core/page.did.php:90 ../core/page.users.php:57 ../core/views/rnav.php:49
 msgid "User"
@@ -13072,11 +13072,11 @@ msgstr ""
 msgid "User Control Panel"
 msgstr "Panneau de l'utilisateur"
 
-#: ../core/functions.inc.php:4927
+#: ../core/functions.inc.php:4937
 msgid "User Devices"
 msgstr "Périphériques utilisateur"
 
-#: ../core/functions.inc.php:4878
+#: ../core/functions.inc.php:4888
 msgid "User Extension"
 msgstr "Extension Utilisateur"
 
@@ -13085,7 +13085,7 @@ msgstr "Extension Utilisateur"
 msgid "User Extension %s: %s"
 msgstr "Extension Utilisateur %s: %s"
 
-#: ../core/functions.inc.php:4192
+#: ../core/functions.inc.php:4202
 msgid "User Extension: "
 msgstr "Extension Utilisateur:"
 
@@ -13101,7 +13101,7 @@ msgstr "Connexion utilisateur"
 msgid "User Panel"
 msgstr "Panneau utilisateur"
 
-#: ../core/functions.inc.php:4881
+#: ../core/functions.inc.php:4891
 msgid "User Password"
 msgstr "Mot de Passe Utilisateur"
 
@@ -13345,7 +13345,7 @@ msgstr "La période d'attente pour arrêter Asterisk"
 msgid "Warning"
 msgstr "Avertissement"
 
-#: ../core/functions.inc.php:5084
+#: ../core/functions.inc.php:5094
 msgid "Warning! Extension"
 msgstr "Attention!'Extension"
 
@@ -13437,7 +13437,7 @@ msgid ""
 "the countdown timer."
 msgstr ""
 
-#: ../core/functions.inc.php:4986
+#: ../core/functions.inc.php:4996
 msgid ""
 "When Enabled send back a call waiting tone when this user is called and is "
 "busy"
@@ -13680,7 +13680,7 @@ msgstr ""
 msgid "Write Inbound Routes"
 msgstr ""
 
-#: ../core/functions.inc.php:4731
+#: ../core/functions.inc.php:4741
 #: ../core/functions.inc/drivers/Dahdi.class.php:108
 #: ../core/functions.inc/drivers/Dahdi.class.php:119
 #: ../core/functions.inc/drivers/Dahdi.class.php:128
@@ -13711,7 +13711,7 @@ msgstr ""
 #: ../core/views/did/advanced_form.php:379
 #: ../core/views/did/advanced_form.php:433 ../core/views/did/basic_form.php:173
 #: ../core/views/did/basic_form.php:200 ../core/views/did/basic_form.php:251
-#: ../core/views/routing/form.php:321 ../core/views/trunks/pjsip.php:293
+#: ../core/views/routing/form.php:322 ../core/views/trunks/pjsip.php:293
 #: ../core/views/trunks/pjsip.php:320 ../core/views/trunks/pjsip.php:348
 #: ../core/views/trunks/pjsip.php:375 ../core/views/trunks/pjsip.php:587
 #: ../core/views/trunks/pjsip.php:835 ../core/views/trunks/pjsip.php:862
@@ -13883,7 +13883,7 @@ msgid ""
 "Chrome Extension or you are not using Chrome"
 msgstr ""
 
-#: ../core/functions.inc.php:4862
+#: ../core/functions.inc.php:4872
 msgid ""
 "You have entered a non-standard dialpattern for your DID. You can only enter "
 "standard dialpatterns. You must use the inbound routing form to enter non-"
@@ -13893,7 +13893,7 @@ msgstr ""
 "que des masques standards. Vous devez utiliser une route entrante pour "
 "entrer un masque non standard."
 
-#: ../core/functions.inc.php:5254
+#: ../core/functions.inc.php:5264
 #: ../core/functions.inc/drivers/Iax2.class.php:110
 #: ../core/functions.inc/drivers/Sip.class.php:264
 msgid ""
@@ -13930,7 +13930,7 @@ msgstr ""
 msgid "You may add multiple subnets, separate them with an &amp;."
 msgstr ""
 
-#: ../core/views/routing/form.php:701 ../core/views/trunks/trunk_footer.php:43
+#: ../core/views/routing/form.php:702 ../core/views/trunks/trunk_footer.php:43
 msgid ""
 "You may choose 7,10,11 digit patterns as your provider allows. If you do not "
 "choose 'Download' this will add a generic 7,10 or ll digit pattern"
@@ -13944,7 +13944,7 @@ msgstr ""
 "Vous pouvez confirmer la sélection restante et essayez de nouveau pour les "
 "éléments listés une fois que les dépendances requises sont respectées."
 
-#: ../core/views/routing/form.php:702 ../core/views/trunks/trunk_footer.php:44
+#: ../core/views/routing/form.php:703 ../core/views/trunks/trunk_footer.php:44
 msgid ""
 "You may select to allow toll free calls such as 800,877 etc as well as "
 "Directory assistance, International dialing and long distance"
@@ -14185,7 +14185,7 @@ msgstr ""
 msgid "and"
 msgstr ""
 
-#: ../core/views/routing/form.php:61
+#: ../core/views/routing/form.php:62
 msgid ""
 "appended to a dial pattern, matches a CallerID or CallerID pattern (for "
 "example, NXXXXXX/104 would match only if dialed by extension \"104\")"
@@ -14281,7 +14281,7 @@ msgstr ""
 msgid "default"
 msgstr ""
 
-#: ../core/functions.inc.php:4822 ../core/functions.inc.php:5170
+#: ../core/functions.inc.php:4832 ../core/functions.inc.php:5180
 #: ../core/page.did.php:8
 msgid "deleted"
 msgstr "supprimé"
@@ -14479,7 +14479,7 @@ msgstr "est endommagé"
 msgid "is disabled"
 msgstr ""
 
-#: ../core/functions.inc.php:5084
+#: ../core/functions.inc.php:5094
 msgid "is not allowed for your account"
 msgstr "n'est pas permise pour votre compte"
 
@@ -14533,11 +14533,11 @@ msgstr "Administration des Modules locaux"
 msgid "logger file removed, core upgrade will provide new file"
 msgstr ""
 
-#: ../core/functions.inc.php:4881 ../core/functions.inc.php:5239
+#: ../core/functions.inc.php:4891 ../core/functions.inc.php:5249
 msgid "logs into a device."
 msgstr "connecté au périphérique"
 
-#: ../core/functions.inc.php:4881 ../core/functions.inc.php:5239
+#: ../core/functions.inc.php:4891 ../core/functions.inc.php:5249
 msgid "logs out of a device."
 msgstr "déconnecté du périphérique"
 
@@ -14551,28 +14551,28 @@ msgid ""
 "<i>mISDN Port Groups</i> to configure)."
 msgstr ""
 
-#: ../core/views/routing/form.php:77 ../core/views/trunks/trunk_footer.php:12
+#: ../core/views/routing/form.php:78 ../core/views/trunks/trunk_footer.php:12
 #: ../core/views/trunks/trunk_header.php:102
 msgid "match pattern"
 msgstr ""
 
-#: ../core/views/routing/form.php:66
+#: ../core/views/routing/form.php:67
 msgid "match pattern:"
 msgstr ""
 
-#: ../core/views/routing/form.php:53 ../core/views/trunks/trunk_header.php:87
+#: ../core/views/routing/form.php:54 ../core/views/trunks/trunk_header.php:87
 msgid "matches any digit from 0-9"
 msgstr "correspond à un chiffre de 0-9"
 
-#: ../core/views/routing/form.php:54 ../core/views/trunks/trunk_header.php:88
+#: ../core/views/routing/form.php:55 ../core/views/trunks/trunk_header.php:88
 msgid "matches any digit from 1-9"
 msgstr "correspond à un chiffre de 1-9"
 
-#: ../core/views/routing/form.php:55 ../core/views/trunks/trunk_header.php:89
+#: ../core/views/routing/form.php:56 ../core/views/trunks/trunk_header.php:89
 msgid "matches any digit from 2-9"
 msgstr "correspond à un chiffre de 2-9"
 
-#: ../core/views/routing/form.php:56 ../core/views/trunks/trunk_header.php:90
+#: ../core/views/routing/form.php:57 ../core/views/trunks/trunk_header.php:90
 msgid ""
 "matches any digit or letter in the brackets (in this example, 1,2,3,7,8,9)"
 msgstr ""
@@ -14642,7 +14642,7 @@ msgstr "nextresult non implémenté"
 msgid "no logger file to remove"
 msgstr ""
 
-#: ../core/functions.inc.php:5136 ../core/views/routing/moh.php:8
+#: ../core/functions.inc.php:5146 ../core/views/routing/moh.php:8
 msgid "none"
 msgstr "aucun"
 
@@ -14693,12 +14693,12 @@ msgstr "mot de passe"
 msgid "php reported: '%s' after copy or unlink attempt!"
 msgstr ""
 
-#: ../core/views/routing/form.php:76 ../core/views/trunks/trunk_footer.php:11
+#: ../core/views/routing/form.php:77 ../core/views/trunks/trunk_footer.php:11
 #: ../core/views/trunks/trunk_header.php:101
 msgid "prefix"
 msgstr "préfixe"
 
-#: ../core/views/routing/form.php:65
+#: ../core/views/routing/form.php:66
 msgid "prefix:"
 msgstr "préfixe :"
 
@@ -14706,12 +14706,12 @@ msgstr "préfixe :"
 msgid "preparing for update"
 msgstr ""
 
-#: ../core/views/routing/form.php:75 ../core/views/trunks/trunk_footer.php:10
+#: ../core/views/routing/form.php:76 ../core/views/trunks/trunk_footer.php:10
 #: ../core/views/trunks/trunk_header.php:100
 msgid "prepend"
 msgstr ""
 
-#: ../core/views/routing/form.php:64
+#: ../core/views/routing/form.php:65
 msgid "prepend:"
 msgstr ""
 
@@ -14781,7 +14781,7 @@ msgstr "route"
 msgid "routes"
 msgstr "routes"
 
-#: ../core/views/routing/form.php:60
+#: ../core/views/routing/form.php:61
 msgid ""
 "separates a dialing prefix from the number (for example, 9|NXXXXXX would "
 "match when some dialed \"95551234\" but would only pass \"5551234\" to the "
@@ -14904,7 +14904,7 @@ msgstr ""
 "quelque soit l'endroit où le numéro à composer doit aller."
 "<br><br><b>exemples:</b><br><br>CAPI/ XXXXXXXX:b"
 
-#: ../core/views/routing/form.php:57
+#: ../core/views/routing/form.php:58
 msgid "wildcard, matches one or more characters"
 msgstr ""
 
