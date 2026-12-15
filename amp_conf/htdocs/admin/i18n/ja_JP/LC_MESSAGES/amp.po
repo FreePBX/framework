@@ -37,7 +37,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FreePBX\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 06:08-0500\n"
+"POT-Creation-Date: 2026-12-15 01:55-0500\n"
 "PO-Revision-Date: 2015-10-29 06:32+0200\n"
 "Last-Translator: Kevin <kevin@qloog.com>\n"
 "Language-Team: Japanese <http://weblate.freepbx.org/projects/freepbx/"
@@ -49,15 +49,15 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2.2-dev\n"
 
-#: ../core/Core.class.php:4733
+#: ../core/Core.class.php:4753
 msgid " Convert the chan_sip extension to PJSIP. Please Run: "
 msgstr ""
 
-#: ../core/Core.class.php:4736
+#: ../core/Core.class.php:4756
 msgid " Convert the sip trunks to pjsip. Please Run: "
 msgstr ""
 
-#: ../core/Core.class.php:4739
+#: ../core/Core.class.php:4759
 msgid " In Advance settings set SIP Channel Driver option to chan_pjsip."
 msgstr ""
 
@@ -600,14 +600,14 @@ msgstr ""
 msgid "%s will be removed from the hard disk"
 msgstr "%s はハードディスクから削除します"
 
-#: ../core/Core.class.php:4406
+#: ../core/Core.class.php:4426
 msgid ""
 "'Launch local AGIs through FastAGI Server' was enabled in Advanced Settings "
 "but PM2 is not installed so we were unable to start the FastAGI server, As a "
 "result all AGIs will be forked inside of Asterisk until this is resolved"
 msgstr ""
 
-#: ../core/Core.class.php:4427
+#: ../core/Core.class.php:4447
 msgid ""
 "'Launch local AGIs through FastAGI Server' was enabled in Advanced Settings "
 "but the FastAGI server was unable to start, As a result all AGIs will be "
@@ -662,15 +662,15 @@ msgstr ""
 msgid "--Select a Group--"
 msgstr ""
 
-#: ../core/Core.class.php:4742
+#: ../core/Core.class.php:4762
 msgid ". It is recommended not to use chan_sip settings."
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:231
+#: amp_conf/htdocs/admin/config.php:233
 msgid ".htaccess files are disabled on this webserver. Please enable them"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:244
+#: amp_conf/htdocs/admin/config.php:246
 msgid ".htaccess files are not supported on this webserver."
 msgstr "このサーバーは .htaccess ファイルをサポートしていません。"
 
@@ -694,7 +694,7 @@ msgstr "10桁のパターン"
 msgid "11 Digit Patterns"
 msgstr "11桁のパターン"
 
-#: amp_conf/htdocs/admin/config.php:673
+#: amp_conf/htdocs/admin/config.php:675
 #, php-format
 msgid "404 Not found (%s)"
 msgstr "404 見つかりませんでした (%s)"
@@ -823,7 +823,7 @@ msgstr ""
 msgid "A route for this DID/CID already exists!"
 msgstr "このDID/CIDのルートは既に存在しています!"
 
-#: ../core/Core.class.php:3200 ../core/functions.inc.php:4360
+#: ../core/Core.class.php:3219 ../core/functions.inc.php:4360
 #, php-format
 msgid "A route with this DID/CID: %s/%s already exists"
 msgstr "このDID/CIDのルート: %s/%s は既に存在しています"
@@ -2158,28 +2158,28 @@ msgstr ""
 msgid "Call successful"
 msgstr ""
 
-#: ../core/Core.class.php:693
+#: ../core/Core.class.php:712
 #, php-format
 msgid "Call trasnfer monitoring service  Failed: %s"
 msgstr ""
 
-#: ../core/Core.class.php:676
+#: ../core/Core.class.php:695
 msgid "Call trasnfer monitoring service is not running"
 msgstr ""
 
-#: ../core/Core.class.php:665
+#: ../core/Core.class.php:684
 msgid "Call trasnfer monitoring service stopped"
 msgstr ""
 
-#: ../core/Core.class.php:669
+#: ../core/Core.class.php:688
 msgid "Call trasnfer monitoring service was not running"
 msgstr ""
 
-#: ../core/Core.class.php:3680
+#: ../core/Core.class.php:3699
 msgid "Caller ID"
 msgstr ""
 
-#: ../core/Core.class.php:3681
+#: ../core/Core.class.php:3700
 msgid "Caller ID Number"
 msgstr ""
 
@@ -2392,7 +2392,7 @@ msgstr "証明書の保存先"
 msgid "ChanSpy"
 msgstr "ChanSpy"
 
-#: ../core/Core.class.php:4731
+#: ../core/Core.class.php:4751
 msgid "Chan_sip module deprecated in Asterisk V21+"
 msgstr ""
 
@@ -2848,7 +2848,7 @@ msgstr ""
 msgid "Convert legacy chan_sip trunks to chan_pjsip trunks. eg: <all/trunkid>"
 msgstr ""
 
-#: ../core/Core.class.php:4763
+#: ../core/Core.class.php:4783
 msgid "Convert the sip trunks to pjsip (Trunk name : "
 msgstr ""
 
@@ -2865,12 +2865,12 @@ msgstr "コア"
 msgid "Core Device's found successfully"
 msgstr ""
 
-#: ../core/Core.class.php:4287
+#: ../core/Core.class.php:4307
 #, php-format
 msgid "Core FastAGI Server has already been running on PID %s for %s"
 msgstr ""
 
-#: ../core/Core.class.php:4359
+#: ../core/Core.class.php:4379
 msgid "Core FastAGI Server is not running"
 msgstr ""
 
@@ -3219,7 +3219,7 @@ msgstr "DID説明"
 msgid "DID Number"
 msgstr "ダイヤルイン番号"
 
-#: ../core/Core.class.php:3840
+#: ../core/Core.class.php:3859
 msgid "DID already exists"
 msgstr ""
 
@@ -3227,11 +3227,11 @@ msgstr ""
 msgid "DID/CID"
 msgstr ""
 
-#: ../core/Core.class.php:3619
+#: ../core/Core.class.php:3638
 msgid "DIDs"
 msgstr ""
 
-#: ../core/Core.class.php:3620
+#: ../core/Core.class.php:3639
 msgid "DIDs / Inbound Routes"
 msgstr ""
 
@@ -3644,8 +3644,8 @@ msgstr ""
 
 #: amp_conf/htdocs/admin/views/module_admin/footer.php:15
 #: amp_conf/htdocs/admin/views/module_admin/tab-modules.php:237
-#: ../core/Core.class.php:3649 ../core/Core.class.php:3650
-#: ../core/Core.class.php:3672 ../core/Core.class.php:3673
+#: ../core/Core.class.php:3668 ../core/Core.class.php:3669
+#: ../core/Core.class.php:3691 ../core/Core.class.php:3692
 #: ../core/functions.inc.php:5238 ../core/page.devices.php:66
 #: ../core/page.devices.php:87 ../core/views/dahdichandids/changrid.php:37
 #: ../core/views/dahdichandids/didForm.php:59
@@ -3658,7 +3658,7 @@ msgstr "説明"
 msgid "Descriptive Name for this Trunk"
 msgstr "このトランクの記述名"
 
-#: ../core/Core.class.php:3684 ../core/views/did/didgrid.php:20
+#: ../core/Core.class.php:3703 ../core/views/did/didgrid.php:20
 msgid "Destination"
 msgstr ""
 
@@ -3784,7 +3784,7 @@ msgstr "開発者モード"
 msgid "Developer and Customization"
 msgstr "開発者とカスタマイズ"
 
-#: ../core/Core.class.php:4086 ../core/functions.inc.php:5181
+#: ../core/Core.class.php:4105 ../core/functions.inc.php:5181
 #: ../core/page.devices.php:65 ../core/page.devices.php:86
 #: ../core/views/rnav.php:81
 msgid "Device"
@@ -3799,7 +3799,7 @@ msgstr ""
 msgid "Device & User Hints Issue"
 msgstr ""
 
-#: ../core/Core.class.php:1711 ../core/Core.class.php:1943
+#: ../core/Core.class.php:1730 ../core/Core.class.php:1962
 msgid "Device Extension was blank or there were no settings defined"
 msgstr ""
 
@@ -3820,7 +3820,7 @@ msgstr "デバイス設定"
 msgid "Device State Busy at"
 msgstr ""
 
-#: ../core/Core.class.php:3653 ../core/Core.class.php:3654
+#: ../core/Core.class.php:3672 ../core/Core.class.php:3673
 msgid "Device Technology"
 msgstr ""
 
@@ -3829,7 +3829,7 @@ msgstr ""
 msgid "Device Type"
 msgstr "デバイスタイプ"
 
-#: ../core/Core.class.php:3794
+#: ../core/Core.class.php:3813
 msgid "Device could not be added."
 msgstr ""
 
@@ -4757,7 +4757,7 @@ msgstr ""
 msgid "Enforce that RTP must be symmetric. This should almost always be on."
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:797
+#: amp_conf/htdocs/admin/config.php:799
 msgid "English"
 msgstr "英語"
 
@@ -4796,7 +4796,7 @@ msgstr ""
 msgid "Error"
 msgstr "エラー"
 
-#: ../core/Core.class.php:1128
+#: ../core/Core.class.php:1147
 msgid "Error Duplicate Channel Entry"
 msgstr "重複したチャネルエントリーエラー"
 
@@ -4836,7 +4836,7 @@ msgstr "テンポラリディレクトリの作成に失敗： %s"
 msgid "Error deleting directory %s (code %d)"
 msgstr "ディレクトリ %s の削除エラー (コード %d)"
 
-#: ../core/Core.class.php:1036 ../core/page.trunks.php:327
+#: ../core/Core.class.php:1055 ../core/page.trunks.php:327
 msgid "Error fetching prefix list for: "
 msgstr "エラー プリフィックスリスト取得： "
 
@@ -5084,8 +5084,8 @@ msgid "Extended"
 msgstr "拡張"
 
 #: amp_conf/htdocs/admin/libraries/Console/Reload.class.php:266
-#: ../core/Core.class.php:3640 ../core/Core.class.php:3641
-#: ../core/Core.class.php:4074 ../core/functions.inc.php:4844
+#: ../core/Core.class.php:3659 ../core/Core.class.php:3660
+#: ../core/Core.class.php:4093 ../core/functions.inc.php:4844
 #: ../core/page.did.php:93 ../core/page.extensions.php:39
 #: ../core/page.extensions.php:132 ../core/page.extensions.php:160
 #: ../core/views/rnav.php:23
@@ -5144,15 +5144,15 @@ msgstr ""
 msgid "Extension has been updated"
 msgstr ""
 
-#: ../core/Core.class.php:3721
+#: ../core/Core.class.php:3740
 msgid "Extension is missing."
 msgstr ""
 
-#: ../core/Core.class.php:3724
+#: ../core/Core.class.php:3743
 msgid "Extension is not numeric."
 msgstr ""
 
-#: ../core/Core.class.php:3727
+#: ../core/Core.class.php:3746
 msgid "Extension name is blank."
 msgstr ""
 
@@ -5176,7 +5176,7 @@ msgstr ""
 msgid "Extension's has been created Successfully"
 msgstr ""
 
-#: amp.i18n.php:858 ../core/Core.class.php:3615 ../core/Core.class.php:3616
+#: amp.i18n.php:858 ../core/Core.class.php:3634 ../core/Core.class.php:3635
 #: ../core/page.extensions.php:26
 msgid "Extensions"
 msgstr "内線"
@@ -5339,7 +5339,7 @@ msgstr "アンインストールスクリプトの実行に失敗しました"
 msgid "Failed to run yum Upgrade"
 msgstr ""
 
-#: ../core/Core.class.php:4338
+#: ../core/Core.class.php:4358
 #, php-format
 msgid "Failed to run: '%s'"
 msgstr ""
@@ -5360,7 +5360,7 @@ msgstr ""
 msgid "Failed to start asterisk version switch"
 msgstr ""
 
-#: ../core/Core.class.php:630
+#: ../core/Core.class.php:649
 msgid "Failed to start call trasnfer monitoring service"
 msgstr ""
 
@@ -5388,11 +5388,11 @@ msgstr "indications.confへの書き込み失敗"
 msgid "Fallback Welcome Page"
 msgstr ""
 
-#: ../core/Core.class.php:4420 ../core/Core.class.php:4427
+#: ../core/Core.class.php:4440 ../core/Core.class.php:4447
 msgid "Fast AGI Server not running"
 msgstr ""
 
-#: ../core/Core.class.php:4378
+#: ../core/Core.class.php:4398
 #, php-format
 msgid "FastAGI Server Failed: %s"
 msgstr ""
@@ -5429,7 +5429,7 @@ msgstr ""
 msgid "Fetchs particular core device"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:654
+#: amp_conf/htdocs/admin/config.php:656
 #, php-format
 msgid "File %s has a revoked signature. Can not load"
 msgstr ""
@@ -5540,7 +5540,7 @@ msgstr ""
 "てレポートします。(最終的にビジーボイスメール挨拶になった)。いいえに設定した"
 "場合、応答されなかったCWは単純に<b>応答なし</b>としてレポートされます。"
 
-#: amp_conf/htdocs/admin/config.php:831
+#: amp_conf/htdocs/admin/config.php:833
 msgid "For further help, please contact"
 msgstr ""
 
@@ -5728,6 +5728,13 @@ msgstr ""
 
 #: ../core/install.php:591
 msgid "Found what appear to be invalid emergency callerid entries."
+msgstr ""
+
+#: ../core/install.php:1324
+msgid ""
+"Framework 17.0.35 and Core 17.0.19 are a security release (CVSS 9.8). "
+"Restart Asterisk for this release to take effect. From the Linux CLI, run "
+"fwconsole restart."
 msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/modulefunctions.class.php:2091
@@ -6065,7 +6072,7 @@ msgid ""
 "authenticate to the system"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:835
+#: amp_conf/htdocs/admin/config.php:837
 msgid "Go Back"
 msgstr ""
 
@@ -6735,7 +6742,7 @@ msgstr ""
 msgid "Inbound Route updated successfully"
 msgstr ""
 
-#: ../core/Core.class.php:4128 ../core/Core.class.php:4137
+#: ../core/Core.class.php:4147 ../core/Core.class.php:4156
 msgid "Inbound Route:"
 msgstr ""
 
@@ -6765,7 +6772,7 @@ msgstr "ブラウザにサーバー名を含む"
 msgid "Incoming"
 msgstr "インバウンド"
 
-#: ../core/Core.class.php:3676 ../core/Core.class.php:3677
+#: ../core/Core.class.php:3695 ../core/Core.class.php:3696
 msgid "Incoming DID"
 msgstr "インバウンドDID"
 
@@ -6976,7 +6983,7 @@ msgstr ""
 msgid "Invalid Trunk Name entered"
 msgstr "無効なトランク名が入力されました"
 
-#: amp_conf/htdocs/admin/config.php:501
+#: amp_conf/htdocs/admin/config.php:503
 msgid "Invalid Username or Password"
 msgstr "無効なユーザー名かパスワード"
 
@@ -6992,7 +6999,7 @@ msgstr ""
 msgid "Invalid email address"
 msgstr "無効なEメールアドレス"
 
-#: ../core/Core.class.php:1040 ../core/page.trunks.php:332
+#: ../core/Core.class.php:1059 ../core/page.trunks.php:332
 msgid "Invalid format for NPA-NXX code (must be format: NXXNXX)"
 msgstr "NPA-NXX コードの無効なフォーマット (正しいフォーマット: NXXNXX)"
 
@@ -7127,7 +7134,7 @@ msgstr ""
 msgid "Launch local AGIs through FastAGI Server"
 msgstr ""
 
-#: ../core/Core.class.php:4420
+#: ../core/Core.class.php:4440
 #, php-format
 msgid ""
 "Launch local AGIs through FastAGI Server' was enabled in Advanced Settings "
@@ -7302,7 +7309,7 @@ msgstr ""
 msgid "Make sure you have access to this item."
 msgstr ""
 
-#: ../core/Core.class.php:1219
+#: ../core/Core.class.php:1238
 msgid "Malformated csv file"
 msgstr ""
 
@@ -8010,7 +8017,7 @@ msgstr ""
 
 #: amp_conf/htdocs/admin/libraries/Console/Setting.class.php:77
 #: amp_conf/htdocs/admin/libraries/Console/Updatemanager.class.php:37
-#: ../core/Core.class.php:3645 ../core/Core.class.php:3646
+#: ../core/Core.class.php:3664 ../core/Core.class.php:3665
 #: ../core/page.extensions.php:40 ../core/page.extensions.php:133
 #: ../core/page.extensions.php:161 ../core/page.users.php:58
 #: ../core/views/rnav.php:24 ../core/views/rnav.php:50
@@ -8165,7 +8172,7 @@ msgstr "音楽なし"
 msgid "No RPMs need to be updated"
 msgstr ""
 
-#: ../core/Core.class.php:4816
+#: ../core/Core.class.php:4836
 msgid "No SIP trunks found."
 msgstr ""
 
@@ -8801,7 +8808,7 @@ msgstr "内部発信コール"
 msgid "Outbound Proxy"
 msgstr ""
 
-#: ../core/Core.class.php:4111
+#: ../core/Core.class.php:4130
 msgid "Outbound Route:"
 msgstr ""
 
@@ -8940,7 +8947,7 @@ msgstr ""
 msgid "PHP Console"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:648
+#: amp_conf/htdocs/admin/config.php:650
 msgid "PHP Console Enabled but not installed"
 msgstr ""
 
@@ -8964,7 +8971,7 @@ msgstr ""
 msgid "PJSIP Settings"
 msgstr ""
 
-#: ../core/Core.class.php:4406
+#: ../core/Core.class.php:4426
 msgid "PM2 Not installed"
 msgstr ""
 
@@ -9261,7 +9268,7 @@ msgstr "数字のみで有効なユーザーパスワードを入力してくだ
 msgid "Please execute"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:829
+#: amp_conf/htdocs/admin/config.php:831
 msgid ""
 "Please host the file and use the \"Download (From Web) option\", or ssh to "
 "your FreePBX system and use \n"
@@ -9291,7 +9298,7 @@ msgid ""
 "`from-did-direct,100,1`"
 msgstr ""
 
-#: ../core/Core.class.php:3730
+#: ../core/Core.class.php:3749
 msgid "Please provide valid device technology"
 msgstr ""
 
@@ -10016,7 +10023,7 @@ msgstr "経路タイプ"
 msgid "Rules:"
 msgstr "ルール："
 
-#: ../core/Console/Convert2pjsip.class.php:54 ../core/Core.class.php:4814
+#: ../core/Console/Convert2pjsip.class.php:54 ../core/Core.class.php:4834
 msgid "Run 'fwconsole reload' to reload config"
 msgstr ""
 
@@ -10072,7 +10079,7 @@ msgstr ""
 msgid "SECURITY NOTICE:"
 msgstr ""
 
-#: ../core/Core.class.php:4051 ../core/Core.class.php:4052
+#: ../core/Core.class.php:4070 ../core/Core.class.php:4071
 #, php-format
 msgid "SIP (%s)"
 msgstr ""
@@ -10185,7 +10192,7 @@ msgstr ""
 msgid "Sangoma Debian Repository GPG Key Update Failed"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:832
+#: amp_conf/htdocs/admin/config.php:834
 msgid "Sangoma Support"
 msgstr ""
 
@@ -10290,7 +10297,7 @@ msgstr ""
 msgid "Security Upgradable Packages"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:640
+#: amp_conf/htdocs/admin/config.php:642
 msgid "Security Warning"
 msgstr ""
 
@@ -10299,6 +10306,10 @@ msgstr ""
 msgid ""
 "Security Warning: PHP version %s is older than 8.2.35. A dashboard "
 "notification has been added."
+msgstr ""
+
+#: ../core/install.php:1323
+msgid "Security release (CVSS 9.8), restart required"
 msgstr ""
 
 #: ../core/install.php:58
@@ -11002,12 +11013,12 @@ msgstr "標準"
 msgid "Start Asterisk and run other needed FreePBX commands"
 msgstr ""
 
-#: ../core/Core.class.php:4333
+#: ../core/Core.class.php:4353
 #, php-format
 msgid "Started Core FastAGI Server. PID is %s"
 msgstr ""
 
-#: ../core/Core.class.php:626
+#: ../core/Core.class.php:645
 #, php-format
 msgid "Started call trasnfer monitoring Service. PID is %s"
 msgstr ""
@@ -11020,7 +11031,7 @@ msgstr ""
 msgid "Starting Cache cleanup"
 msgstr ""
 
-#: ../core/Core.class.php:4292
+#: ../core/Core.class.php:4312
 msgid "Starting Core FastAGI Server..."
 msgstr ""
 
@@ -11069,23 +11080,23 @@ msgstr ""
 msgid "Stop Asterisk and run other needed FreePBX commands"
 msgstr ""
 
-#: ../core/Core.class.php:689
+#: ../core/Core.class.php:708
 msgid "Stopped Call trasnfer monitoring service "
 msgstr ""
 
-#: ../core/Core.class.php:4374
+#: ../core/Core.class.php:4394
 msgid "Stopped FastAGI Server"
 msgstr ""
 
-#: ../core/Core.class.php:647
+#: ../core/Core.class.php:666
 msgid "Stopped call trasnfer monitoring service"
 msgstr ""
 
-#: ../core/Core.class.php:681
+#: ../core/Core.class.php:700
 msgid "Stopping Call trasnfer monitoring service "
 msgstr ""
 
-#: ../core/Core.class.php:4365
+#: ../core/Core.class.php:4385
 msgid "Stopping Core FastAGI Server"
 msgstr ""
 
@@ -11590,7 +11601,7 @@ msgid ""
 "recommended that it be changed to app_confbridge."
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:138
+#: amp_conf/htdocs/admin/config.php:140
 msgid "The autoloader is damaged. Please run: "
 msgstr ""
 
@@ -11613,7 +11624,7 @@ msgid ""
 "the CLI."
 msgstr ""
 
-#: ../core/Core.class.php:3685
+#: ../core/Core.class.php:3704
 msgid ""
 "The context, extension, priority to go to when this DID is matched. Example: "
 "app-daynight,0,1"
@@ -12222,7 +12233,7 @@ msgstr ""
 msgid "There was an error converting extension %s to PJSIP:"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:828
+#: amp_conf/htdocs/admin/config.php:830
 msgid ""
 "There was an error uploading the module tar ball due to its size being "
 "greater than post_max_size {"
@@ -12297,8 +12308,8 @@ msgid ""
 msgstr ""
 
 #: ../core/Api/Gql/Devices.php:35 ../core/Api/Gql/Extensions.php:48
-#: ../core/Api/Gql/Extensions.php:195 ../core/Core.class.php:1718
-#: ../core/Core.class.php:1950
+#: ../core/Api/Gql/Extensions.php:195 ../core/Core.class.php:1737
+#: ../core/Core.class.php:1969
 msgid "This device id is already in use"
 msgstr "このデバイスIDは既に使用されています"
 
@@ -12551,7 +12562,7 @@ msgid ""
 "setup that uses it."
 msgstr ""
 
-#: ../core/Core.class.php:3184
+#: ../core/Core.class.php:3203
 #, php-format
 msgid "This user/extension %s is already in use"
 msgstr "このユーザー/内線番号 %s は既に使用中です"
@@ -12703,7 +12714,7 @@ msgid ""
 "(such as 'bookworm') instead of 'stable'."
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:232
+#: amp_conf/htdocs/admin/config.php:234
 #, php-format
 msgid ""
 "To protect the integrity of your server, you must allow overrides in your "
@@ -12761,11 +12772,11 @@ msgstr "トランク名とユーザーコンテキストを同じ値に設定す
 msgid "Trunk Sequence for Matched Routes"
 msgstr "一致したルートのトランクシーケンス"
 
-#: ../core/Core.class.php:4813
+#: ../core/Core.class.php:4833
 msgid "Trunk converted successfully!"
 msgstr ""
 
-#: ../core/Core.class.php:4119
+#: ../core/Core.class.php:4138
 msgid "Trunk:"
 msgstr ""
 
@@ -12774,7 +12785,7 @@ msgstr ""
 msgid "Trunk: %s (%s)"
 msgstr "トランク： %s (%s)"
 
-#: amp.i18n.php:872 ../core/Core.class.php:3623
+#: amp.i18n.php:872 ../core/Core.class.php:3642
 #: ../core/views/trunks/bootnav.php:20 ../core/views/trunks/main.php:2
 #: ../core/views/trunks/popover_main.php:9
 msgid "Trunks"
@@ -12861,13 +12872,13 @@ msgstr "ユーザー詳細"
 msgid "UTC"
 msgstr ""
 
-#: ../core/Core.class.php:1869
+#: ../core/Core.class.php:1888
 msgid ""
 "Unable to change device driver. The device is already set to the specified "
 "driver"
 msgstr ""
 
-#: ../core/Core.class.php:1863
+#: ../core/Core.class.php:1882
 msgid "Unable to change device driver. Unable to fetch the device"
 msgstr ""
 
@@ -13113,7 +13124,7 @@ msgstr ""
 msgid "Unsigned"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:643
+#: amp_conf/htdocs/admin/config.php:645
 msgid "Unsigned Module(s)"
 msgstr ""
 
@@ -13129,9 +13140,9 @@ msgstr ""
 msgid "Unsupported"
 msgstr "サポート対象外"
 
-#: ../core/Core.class.php:1198 ../core/Core.class.php:1208
-#: ../core/Core.class.php:1225 ../core/Core.class.php:1231
-#: ../core/Core.class.php:1236
+#: ../core/Core.class.php:1217 ../core/Core.class.php:1227
+#: ../core/Core.class.php:1244 ../core/Core.class.php:1250
+#: ../core/Core.class.php:1255
 msgid "Unsupported Pattern file format"
 msgstr ""
 
@@ -13333,7 +13344,7 @@ msgstr ""
 msgid "Use"
 msgstr ""
 
-#: ../core/Core.class.php:3624
+#: ../core/Core.class.php:3643
 msgid "Use Bulk Handler to import or export PJSIP trunk configuration."
 msgstr ""
 
@@ -13443,7 +13454,7 @@ msgid ""
 "barbushin/php-console"
 msgstr ""
 
-#: ../core/Core.class.php:4098 ../core/functions.inc.php:4846
+#: ../core/Core.class.php:4117 ../core/functions.inc.php:4846
 #: ../core/page.devices.php:68 ../core/page.devices.php:89
 #: ../core/page.did.php:90 ../core/page.users.php:57 ../core/views/rnav.php:49
 msgid "User"
@@ -13503,7 +13514,7 @@ msgstr "ユーザーパスワード"
 msgid "User caller ID"
 msgstr ""
 
-#: ../core/Core.class.php:3821
+#: ../core/Core.class.php:3840
 msgid "User could not be added."
 msgstr ""
 
@@ -14328,7 +14339,7 @@ msgstr ""
 msgid "You have a disabled module"
 msgstr "1つのモジュールが無効になってます"
 
-#: amp_conf/htdocs/admin/config.php:648
+#: amp_conf/htdocs/admin/config.php:650
 msgid ""
 "You have enabled PHP Console in Advanced settings but have not installed the "
 "Chrome Extension or you are not using Chrome"
@@ -14424,7 +14435,7 @@ msgstr ""
 msgid "You must have a proper freepbx.conf file to proceed"
 msgstr ""
 
-#: ../core/Core.class.php:3177
+#: ../core/Core.class.php:3196
 msgid "You must put in an extension (or user) number"
 msgstr "内線(またはユーザー)番号を入力は必須です"
 
@@ -14466,7 +14477,7 @@ msgstr ""
 msgid "Your %s version (%s) is incompatible."
 msgstr "あなたのお持ちの %s バージョン (%s) は互換性がありません。"
 
-#: amp_conf/htdocs/admin/config.php:609
+#: amp_conf/htdocs/admin/config.php:611
 msgid ""
 "Your Zend Configuration is not fully setup. Please recitfy the problem and "
 "reload this page"
@@ -14651,7 +14662,7 @@ msgstr ""
 msgid "apply configuration settings after new core module loaded"
 msgstr ""
 
-#: ../core/Core.class.php:653
+#: ../core/Core.class.php:672
 msgid "call trasnfer monitoring service stopped"
 msgstr ""
 
@@ -14866,7 +14877,7 @@ msgstr ""
 msgid "fwconsole command"
 msgstr ""
 
-#: ../core/Core.class.php:4733
+#: ../core/Core.class.php:4753
 msgid "fwconsole convert2pjsip -a."
 msgstr ""
 
@@ -14875,7 +14886,7 @@ msgstr ""
 msgid "fwconsole is not executable at %s"
 msgstr ""
 
-#: ../core/Core.class.php:4736
+#: ../core/Core.class.php:4756
 msgid "fwconsole trunks --converttopjsip <all/trunkid>."
 msgstr ""
 
@@ -14899,7 +14910,7 @@ msgstr ""
 msgid "has one or more conflicts"
 msgstr ""
 
-#: amp_conf/htdocs/admin/config.php:245
+#: amp_conf/htdocs/admin/config.php:247
 #, php-format
 msgid ""
 "htaccess files help protect the integrity of your server. Please make sure "
@@ -15251,7 +15262,7 @@ msgstr ""
 msgid "setting AMP_ACCESS_DB_CREDS to true"
 msgstr ""
 
-#: ../core/Core.class.php:3700 ../core/Core.class.php:3701
+#: ../core/Core.class.php:3719 ../core/Core.class.php:3720
 msgid "sip server"
 msgstr ""
 
@@ -15260,7 +15271,7 @@ msgstr ""
 msgid "sip:[username]@[ip]:[port]"
 msgstr ""
 
-#: ../core/Core.class.php:3741
+#: ../core/Core.class.php:3760
 msgid "sip_server is missing."
 msgstr ""
 
@@ -15288,7 +15299,7 @@ msgstr ""
 msgid "to run sysadmin hook"
 msgstr ""
 
-#: ../core/Core.class.php:3696 ../core/Core.class.php:3697
+#: ../core/Core.class.php:3715 ../core/Core.class.php:3716
 msgid "trunk name"
 msgstr ""
 
@@ -15296,7 +15307,7 @@ msgstr ""
 msgid "trunk_name"
 msgstr ""
 
-#: ../core/Core.class.php:3738
+#: ../core/Core.class.php:3757
 msgid "trunk_name is missing."
 msgstr ""
 
